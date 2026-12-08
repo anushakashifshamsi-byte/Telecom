@@ -1,0 +1,167 @@
+@{
+    ViewData["Title"] = "Dashboard Overview";
+    var recentOrders = ViewBag.RecentOrders as IEnumerable<Telecom.Models.Order> ?? Enumerable.Empty<Telecom.Models.Order>();
+}
+
+<div class="container-fluid px-4 pt-4">
+    <div class="row mb-4">
+        <div class="col-12">
+            <h2 class="fw-bold text-primary"><i class="bi bi-grid-fill me-2"></i>Telecom Operations Center</h2>
+            <p class="text-muted">Welcome to the Nexus Telecom System Management Portal.</p>
+        </div>
+    </div>
+
+    <!-- Metric Cards -->
+    <div class="row g-4 mb-4">
+        <!-- Total Orders -->
+        <div class="col-xl-3 col-md-6">
+            <div class="card border-0 shadow-sm rounded-4 bg-primary text-white p-3">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div>
+                        <span class="fs-6 text-white-50">Total Orders</span>
+                        <h2 class="fw-bold my-1">@ViewBag.TotalOrders</h2>
+                        <a asp-action="OrdersFeasibility" class="text-white text-decoration-none small">View Orders <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                    <i class="bi bi-cart-check fs-1 text-white-50"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pending Feasibility -->
+        <div class="col-xl-3 col-md-6">
+            <div class="card border-0 shadow-sm rounded-4 bg-warning text-dark p-3">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div>
+                        <span class="fs-6 text-dark-50">Pending Feasibility</span>
+                        <h2 class="fw-bold my-1">@ViewBag.PendingFeasibility</h2>
+                        <a asp-action="OrdersFeasibility" class="text-dark text-decoration-none small fw-bold">Review Feasibility <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                    <i class="bi bi-hourglass-split fs-1 text-dark-50"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Active Connections -->
+        <div class="col-xl-3 col-md-6">
+            <div class="card border-0 shadow-sm rounded-4 bg-success text-white p-3">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div>
+                        <span class="fs-6 text-white-50">Active Connections</span>
+                        <h2 class="fw-bold my-1">@ViewBag.ActiveConnections</h2>
+                        <a asp-action="OrdersFeasibility" class="text-white text-decoration-none small">View Lines <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                    <i class="bi bi-router-fill fs-1 text-white-50"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Unpaid Bills -->
+        <div class="col-xl-3 col-md-6">
+            <div class="card border-0 shadow-sm rounded-4 bg-danger text-white p-3">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div>
+                        <span class="fs-6 text-white-50">Unpaid Invoices</span>
+                        <h2 class="fw-bold my-1">@ViewBag.UnpaidBills</h2>
+                        <a asp-action="BillingList" class="text-white text-decoration-none small">Collect Payments <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                    <i class="bi bi-exclamation-triangle-fill fs-1 text-white-50"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Secondary Metrics -->
+    <div class="row g-4 mb-4">
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 p-3 bg-white">
+                <div class="d-flex align-items-center">
+                    <div class="p-3 bg-info bg-opacity-10 text-info rounded-circle me-3">
+                        <i class="bi bi-people-fill fs-3"></i>
+                    </div>
+                    <div>
+                        <div class="text-muted small">Registered Subscribers</div>
+                        <h4 class="fw-bold mb-0">@ViewBag.TotalCustomers</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 p-3 bg-white">
+                <div class="d-flex align-items-center">
+                    <div class="p-3 bg-secondary bg-opacity-10 text-secondary rounded-circle me-3">
+                        <i class="bi bi-boxes fs-3"></i>
+                    </div>
+                    <div>
+                        <div class="text-muted small">Hardware Inventory Items</div>
+                        <h4 class="fw-bold mb-0">@ViewBag.TotalProducts</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 p-3 bg-white">
+                <div class="d-flex align-items-center">
+                    <div class="p-3 bg-danger bg-opacity-10 text-danger rounded-circle me-3">
+                        <i class="bi bi-battery-charging fs-3"></i>
+                    </div>
+                    <div>
+                        <div class="text-muted small">Low Stock Alert (&lt;10)</div>
+                        <h4 class="fw-bold mb-0 text-danger">@ViewBag.LowStockProducts</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Orders Table -->
+    <div class="card border-0 shadow-sm rounded-4 mb-4">
+        <div class="card-header bg-white border-0 py-3 d-flex justify-content-between align-items-center">
+            <h5 class="fw-bold text-dark mb-0"><i class="bi bi-clock-history text-primary me-2"></i>Recent Incoming Orders</h5>
+            <a asp-action="OrdersFeasibility" class="btn btn-sm btn-outline-primary">Manage All Orders</a>
+        </div>
+        <div class="card-body p-0">
+            @if (recentOrders.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Subscriber</th>
+                                <th>Service Plan</th>
+                                <th>Feasibility</th>
+                                <th>Order Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var ord in recentOrders)
+                            {
+                                <tr>
+                                    <td><strong class="font-monospace text-primary">@ord.CustomOrderId</strong></td>
+                                    <td>@(ord.Customer != null ? $"{ord.Customer.FirstName} {ord.Customer.LastName}" : "N/A")</td>
+                                    <td>@ord.Plan?.PlanName</td>
+                                    <td>
+                                        <span class="badge @(ord.FeasibilityStatus == "Feasible" ? "bg-success" : (ord.FeasibilityStatus == "Not Feasible" ? "bg-danger" : "bg-warning text-dark"))">
+                                            @ord.FeasibilityStatus
+                                        </span>
+                                    </td>
+                                    <td><span class="badge bg-secondary">@ord.OrderStatus</span></td>
+                                    <td>
+                                        <a asp-action="OrdersFeasibility" class="btn btn-sm btn-light border">
+                                            Process <i class="bi bi-arrow-right"></i>
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+            else
+            {
+                <div class="p-4 text-center text-muted">No recent orders found.</div>
+            }
+        </div>
+    </div>
+</div>

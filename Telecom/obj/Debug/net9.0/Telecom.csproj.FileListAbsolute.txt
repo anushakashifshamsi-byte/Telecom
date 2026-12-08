@@ -1,0 +1,1193 @@
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\appsettings.json
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Telecom.staticwebassets.runtime.json
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Telecom.staticwebassets.endpoints.json
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Telecom.exe
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Telecom.deps.json
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Telecom.runtimeconfig.json
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Telecom.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Telecom.pdb
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Humanizer.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Build.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Build.Tasks.Core.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Build.Utilities.Core.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.VisualStudio.Setup.Configuration.Interop.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\NuGet.Common.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.Resources.Extensions.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\asp\Desktop\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\Telecom.csproj.AssemblyReference.cache
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\Telecom.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\Telecom.AssemblyInfoInputs.cache
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\Telecom.AssemblyInfo.cs
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\Telecom.csproj.CoreCompileInputs.cache
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\Telecom.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\Telecom.RazorAssemblyInfo.cache
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\Telecom.RazorAssemblyInfo.cs
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\scopedcss\bundle\Telecom.styles.css
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\scopedcss\projectbundle\Telecom.bundle.scp.css
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\r15z7dkqf6-e4odqht2ls.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\8z89hpu49k-0hj58n1tze.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\3lpgz3ov82-ilqnlmewka.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\tph65gpsw8-n6yr6azyen.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\miq2vl6bmg-8ndhj1o9f2.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\4av94nmbnx-i59nqv8lsx.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\vzsrf4hgcg-0c1d32ph4u.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\gvos5xnnzp-026e6kk7rh.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\v567hipa6u-wvublzrdv8.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\idz9ebin3p-p7hj2jktuy.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\xl03b1lu3k-i8fj6rnb82.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\j2ohdyt7ck-b9sayid5wm.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\vh2k5r6chd-61n19gt1b8.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\f57xxvz4ai-xtxxf3hu2r.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\gykx8h5gqa-bqjiyaj88i.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\2ffotrp21w-c2jlpeoesf.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\yusc05yqfx-erw9l3u2r3.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\menyqt5dze-aexeepp0ev.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\11tkr568el-d7shbmvgxk.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\f7no29vagg-ausgxo2sd3.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\xo4z165ryc-k8d9w2qqmf.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\39tegsaft7-cosvhxvwiu.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\h27guj5ufz-ub07r2b239.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\jqxt5pexft-fvhpjtyr6v.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\ibyfa1ljwd-b7pk76d08c.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\iq0vxjm8h5-fsbi9cje9m.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\kt2wb3n1ye-rzd6atqjts.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\608nnhbplo-ee0r1s7dh0.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\8u4lad89ii-dxx9fxp4il.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\brvm9a9hfk-jd9uben2k1.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\xk4aud2vk1-khv3u5hwcm.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\siouheud0j-r4e9w2rdcm.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\vrza6wc3t0-lcd1t2u6c8.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\qy24on6qp5-c2oey78nd0.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\ucn3m06512-tdbxkamptv.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\r4b7rz3c35-j5mq2jizvt.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\e4xnpqp0lb-06098lyss8.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\38u0l39sx2-nvvlpmu67g.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\rorle95nbb-s35ty4nyc5.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\2zkks7x8hw-pj5nd1wqec.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\5qwv5vi74i-46ein0sx1k.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\n2efzwdkx1-v0zj4ognzu.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\2mghqxin32-37tfw0ft22.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\zztn8ielfx-hrwsygsryq.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\lyk5myalbf-pk9g2wxc8p.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\mokoh8skji-ft3s53vfgj.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\gtoaand0qi-6cfz1n2cew.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\t5sjjzygh3-6pdc2jztkx.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\3wnqjoazdt-493y06b0oq.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\y0bieuz73c-iovd86k7lj.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\pfkihtc0cf-vr1egmr9el.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\1isp6choix-kbrnm935zg.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\ea05azpnx9-jj8uyg4cgr.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\1pu4iiqcy5-y7v9cxd14o.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\znngf12wc8-notf2xhcfb.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\x2i9qcetax-h1s4sie4z3.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\tqk1ipb7dl-63fj8s7r0e.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\aufg7pgo1l-0j3bgjxly4.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\pf9u9ta3j3-47otxtyo56.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\v5b04ey4p9-4v8eqarkd7.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\h2xn95f94g-356vix0kms.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\fimg4lx8jq-83jwlth58m.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\eoj5r9bzfg-mrlpezrjn3.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\fm2o6lnqge-lzl9nlhx6b.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\t8ua2odug5-ag7o75518u.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\kxyu48hvr0-x0q3zqp4vz.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\smpfivmawn-0i3buxo5is.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\460rpagbko-o1o13a6vjx.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\6veyvyj13v-ttgo8qnofa.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\7c17t2ykg4-2z0ns9nrw6.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\7iy21hecwm-muycvpuwrr.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\tl1zatbomi-87fc7y1x7t.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\eiuh1bt0g3-mlv21k5csn.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\jssw125z3l-05qekhgmpv.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\compressed\xg51anbvbi-05qekhgmpv.gz
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\Telecom.csproj.Up2Date
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\Telecom.dll
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\refint\Telecom.dll
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\Telecom.pdb
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\Telecom.genruntimeconfig.cache
+C:\Users\asp\Desktop\Telecom\Telecom\obj\Debug\net9.0\ref\Telecom.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Telecom.staticwebassets.runtime.json
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Telecom.staticwebassets.endpoints.json
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Telecom.exe
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Telecom.deps.json
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Telecom.runtimeconfig.json
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Telecom.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Telecom.pdb
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Humanizer.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Build.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Build.Framework.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Build.Tasks.Core.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Build.Utilities.Core.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Elfie.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Features.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.DiaSymReader.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.DotNet.Scaffolding.Shared.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.NET.StringTools.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.VisualStudio.Setup.Configuration.Interop.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\dotnet-aspnet-codegenerator-design.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\NuGet.Common.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\NuGet.Configuration.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\NuGet.DependencyResolver.Core.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\NuGet.Frameworks.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\NuGet.LibraryModel.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\NuGet.Packaging.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\NuGet.ProjectModel.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\NuGet.Protocol.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\NuGet.Versioning.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Resources.Extensions.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\af\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ar\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\az\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\bg\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\bn-BD\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\cs\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\da\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\de\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\el\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\es\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\fa\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\fi-FI\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\fr\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\fr-BE\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\he\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\hr\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\hu\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\hy\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\id\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\is\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\it\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ja\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ko-KR\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ku\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\lv\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ms-MY\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\mt\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\nb\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\nb-NO\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\nl\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pl\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pt\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ro\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ru\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\sk\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\sl\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\sr\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\sr-Latn\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\sv\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\th-TH\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\tr\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\uk\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\uz-Cyrl-UZ\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\uz-Latn-UZ\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\vi\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-CN\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Humanizer.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net8.0\System.Windows.Extensions.dll
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.csproj.AssemblyReference.cache
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.AssemblyInfoInputs.cache
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.AssemblyInfo.cs
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.RazorAssemblyInfo.cache
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.RazorAssemblyInfo.cs
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\scopedcss\bundle\Telecom.styles.css
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\scopedcss\projectbundle\Telecom.bundle.scp.css
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\8rv2yqfg33-{0}-e4odqht2ls-e4odqht2ls.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\oc3um5wjej-{0}-0hj58n1tze-0hj58n1tze.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\vjjjnymvs8-{0}-ilqnlmewka-ilqnlmewka.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\1blsyp73up-{0}-n6yr6azyen-n6yr6azyen.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\omb5mwls6n-{0}-8ndhj1o9f2-8ndhj1o9f2.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\bw4w3hgdfi-{0}-i59nqv8lsx-i59nqv8lsx.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\byjoe0l0or-{0}-0c1d32ph4u-0c1d32ph4u.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\hodfo6pqrh-{0}-026e6kk7rh-026e6kk7rh.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\9vl3p7fwyn-{0}-wvublzrdv8-wvublzrdv8.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\42kfgyx8yr-{0}-p7hj2jktuy-p7hj2jktuy.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\6mhju3c5d8-{0}-i8fj6rnb82-i8fj6rnb82.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ikzqper07a-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\yjq3wpgxls-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\dfzlq21zym-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\zld2jpaq71-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\v9p4m7stnz-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\7cqqd0j2x6-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\q8eb1yqrym-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\l8synokqeu-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\czifqo97i7-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ybhtqn5cb0-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\m09zxhtida-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\n5cevqlsdr-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\j2knbjo8mr-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ut1s9361fx-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\1vksivl6rd-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\sz4py1hsc2-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\lhz4a3env5-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\uqywbhwojg-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\z0lnsmv0xu-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ko9a8d4ayf-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\cujbqwmxdg-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\jwweryubxw-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\qvnbglfpj5-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\x9dyq9qhlz-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\71d5ll2bxr-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\nqpt9v0tda-{0}-06098lyss8-06098lyss8.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ji7xfdinej-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\9uo2mwbf4k-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\tlgmw30hbw-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\2zss463cel-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\igjfpbqui4-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\nblljyfoj4-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\2ad0fzod3c-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ytqqz85pka-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\5nw9uzu926-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\3mwa1zvwox-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\6rtuew2j78-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\exvg8qog2l-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\clbccy6drh-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\tl55ey3njn-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\cg4hfd5e2o-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\7o6v099jgm-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\csahn6h777-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\miyemzwgza-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\8rqcprn2x4-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\8azlavms0j-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\qyh11vso5e-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ahlhgalryo-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\zle6x3vmk0-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\fnf2c7lp0h-{0}-356vix0kms-356vix0kms.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\h8qw04yu5s-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\mtd1chzl3l-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ny9149ucry-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\5byc0u1hfz-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\fsuidhyakg-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\326dfzrf2k-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\33ykv28s4j-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\hm4k0gbt2e-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\cj0k2indw5-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\b5kl33hlwa-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\qv2qpp8x7h-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\2kgbcxr8so-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\xvh4f4zczd-{0}-7vhzb1aslr-7vhzb1aslr.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\1u162vlhp3-{0}-7vhzb1aslr-7vhzb1aslr.gz
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\swae.build.ex.cache
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.csproj.Up2Date
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.dll
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\refint\Telecom.dll
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.pdb
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.genruntimeconfig.cache
+C:\Users\DELL\Documents\Telecom\Telecom\obj\Debug\net9.0\ref\Telecom.dll
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Views\appsettings.Development.json
+C:\Users\DELL\Documents\Telecom\Telecom\bin\Debug\net9.0\Views\appsettings.json
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\Telecom.dll
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\refint\Telecom.dll
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\Telecom.pdb
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Telecom.staticwebassets.endpoints.json
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Telecom.staticwebassets.runtime.json
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Telecom.exe
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Telecom.deps.json
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Telecom.runtimeconfig.json
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Telecom.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Telecom.pdb
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Humanizer.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\Telecom.csproj.AssemblyReference.cache
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\Telecom.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\Telecom.AssemblyInfoInputs.cache
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\Telecom.AssemblyInfo.cs
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\Telecom.csproj.CoreCompileInputs.cache
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\Telecom.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\Telecom.RazorAssemblyInfo.cache
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\Telecom.RazorAssemblyInfo.cs
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\scopedcss\bundle\Telecom.styles.css
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\scopedcss\projectbundle\Telecom.bundle.scp.css
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\oc3um5wjej-{0}-0hj58n1tze-0hj58n1tze.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\vjjjnymvs8-{0}-ilqnlmewka-ilqnlmewka.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\1blsyp73up-{0}-n6yr6azyen-n6yr6azyen.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\omb5mwls6n-{0}-8ndhj1o9f2-8ndhj1o9f2.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\bw4w3hgdfi-{0}-i59nqv8lsx-i59nqv8lsx.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\byjoe0l0or-{0}-0c1d32ph4u-0c1d32ph4u.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\hodfo6pqrh-{0}-026e6kk7rh-026e6kk7rh.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\9vl3p7fwyn-{0}-wvublzrdv8-wvublzrdv8.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\42kfgyx8yr-{0}-p7hj2jktuy-p7hj2jktuy.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\6mhju3c5d8-{0}-i8fj6rnb82-i8fj6rnb82.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\ikzqper07a-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\yjq3wpgxls-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\dfzlq21zym-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\zld2jpaq71-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\v9p4m7stnz-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\7cqqd0j2x6-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\q8eb1yqrym-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\l8synokqeu-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\czifqo97i7-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\ybhtqn5cb0-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\m09zxhtida-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\n5cevqlsdr-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\j2knbjo8mr-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\ut1s9361fx-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\1vksivl6rd-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\sz4py1hsc2-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\lhz4a3env5-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\uqywbhwojg-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\z0lnsmv0xu-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\ko9a8d4ayf-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\cujbqwmxdg-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\jwweryubxw-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\qvnbglfpj5-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\x9dyq9qhlz-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\71d5ll2bxr-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\nqpt9v0tda-{0}-06098lyss8-06098lyss8.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\ji7xfdinej-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\9uo2mwbf4k-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\tlgmw30hbw-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\2zss463cel-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\igjfpbqui4-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\nblljyfoj4-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\2ad0fzod3c-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\ytqqz85pka-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\5nw9uzu926-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\3mwa1zvwox-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\6rtuew2j78-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\exvg8qog2l-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\clbccy6drh-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\tl55ey3njn-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\cg4hfd5e2o-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\7o6v099jgm-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\csahn6h777-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\miyemzwgza-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\8rqcprn2x4-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\8azlavms0j-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\qyh11vso5e-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\ahlhgalryo-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\zle6x3vmk0-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\fnf2c7lp0h-{0}-356vix0kms-356vix0kms.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\h8qw04yu5s-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\mtd1chzl3l-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\ny9149ucry-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\5byc0u1hfz-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\fsuidhyakg-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\326dfzrf2k-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\33ykv28s4j-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\hm4k0gbt2e-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\cj0k2indw5-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\b5kl33hlwa-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\qv2qpp8x7h-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\2kgbcxr8so-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\xvh4f4zczd-{0}-7vhzb1aslr-7vhzb1aslr.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\1u162vlhp3-{0}-7vhzb1aslr-7vhzb1aslr.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\swae.build.ex.cache
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\Telecom.csproj.Up2Date
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\Telecom.genruntimeconfig.cache
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\ref\Telecom.dll
+C:\Users\pc\Downloads\Telecom\Telecom\bin\Debug\net9.0\appsettings.json
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\compressed\8rv2yqfg33-{0}-larns3zaly-larns3zaly.gz
+C:\Users\pc\Downloads\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\appsettings.json
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Telecom.staticwebassets.endpoints.json
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Telecom.staticwebassets.runtime.json
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Telecom.exe
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Telecom.deps.json
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Telecom.runtimeconfig.json
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Telecom.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Telecom.pdb
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Humanizer.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.csproj.AssemblyReference.cache
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.AssemblyInfoInputs.cache
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.AssemblyInfo.cs
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.csproj.CoreCompileInputs.cache
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.RazorAssemblyInfo.cache
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.RazorAssemblyInfo.cs
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\scopedcss\bundle\Telecom.styles.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\scopedcss\projectbundle\Telecom.bundle.scp.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\8rv2yqfg33-{0}-larns3zaly-larns3zaly.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\oc3um5wjej-{0}-0hj58n1tze-0hj58n1tze.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\vjjjnymvs8-{0}-ilqnlmewka-ilqnlmewka.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\1blsyp73up-{0}-n6yr6azyen-n6yr6azyen.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\omb5mwls6n-{0}-8ndhj1o9f2-8ndhj1o9f2.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\bw4w3hgdfi-{0}-i59nqv8lsx-i59nqv8lsx.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\byjoe0l0or-{0}-0c1d32ph4u-0c1d32ph4u.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\hodfo6pqrh-{0}-026e6kk7rh-026e6kk7rh.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\9vl3p7fwyn-{0}-wvublzrdv8-wvublzrdv8.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\42kfgyx8yr-{0}-p7hj2jktuy-p7hj2jktuy.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\6mhju3c5d8-{0}-i8fj6rnb82-i8fj6rnb82.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ikzqper07a-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\yjq3wpgxls-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\dfzlq21zym-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\zld2jpaq71-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\v9p4m7stnz-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\7cqqd0j2x6-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\q8eb1yqrym-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\l8synokqeu-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\czifqo97i7-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ybhtqn5cb0-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\m09zxhtida-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\n5cevqlsdr-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\j2knbjo8mr-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ut1s9361fx-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\1vksivl6rd-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\sz4py1hsc2-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\lhz4a3env5-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\uqywbhwojg-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\z0lnsmv0xu-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ko9a8d4ayf-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\cujbqwmxdg-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\jwweryubxw-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\qvnbglfpj5-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\x9dyq9qhlz-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\71d5ll2bxr-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\nqpt9v0tda-{0}-06098lyss8-06098lyss8.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ji7xfdinej-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\9uo2mwbf4k-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\tlgmw30hbw-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\2zss463cel-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\igjfpbqui4-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\nblljyfoj4-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\2ad0fzod3c-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ytqqz85pka-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\5nw9uzu926-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\3mwa1zvwox-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\6rtuew2j78-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\exvg8qog2l-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\clbccy6drh-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\tl55ey3njn-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\cg4hfd5e2o-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\7o6v099jgm-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\csahn6h777-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\miyemzwgza-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\8rqcprn2x4-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\8azlavms0j-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\qyh11vso5e-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ahlhgalryo-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\zle6x3vmk0-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\fnf2c7lp0h-{0}-356vix0kms-356vix0kms.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\h8qw04yu5s-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\mtd1chzl3l-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\ny9149ucry-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\5byc0u1hfz-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\fsuidhyakg-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\326dfzrf2k-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\33ykv28s4j-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\hm4k0gbt2e-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\cj0k2indw5-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\b5kl33hlwa-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\qv2qpp8x7h-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\2kgbcxr8so-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\xvh4f4zczd-{0}-7vhzb1aslr-7vhzb1aslr.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\compressed\1u162vlhp3-{0}-7vhzb1aslr-7vhzb1aslr.gz
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\swae.build.ex.cache
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.csproj.Up2Date
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\refint\Telecom.dll
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.pdb
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\Telecom.genruntimeconfig.cache
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\obj\Debug\net9.0\ref\Telecom.dll

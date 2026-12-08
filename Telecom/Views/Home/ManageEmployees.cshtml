@@ -1,0 +1,159 @@
+@model IEnumerable<Telecom.Models.Employee>
+@{
+    ViewData["Title"] = "Employees";
+    var stores = ViewBag.Stores as IEnumerable<Telecom.Models.RetailStore> ?? Enumerable.Empty<Telecom.Models.RetailStore>();
+    var roles = ViewBag.Roles as IEnumerable<Telecom.Models.Role> ?? Enumerable.Empty<Telecom.Models.Role>();
+}
+
+<div class="container-fluid px-4 pt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h3 class="fw-bold text-primary"><i class="bi bi-people-fill me-2"></i>Staff Directory & System Access</h3>
+            <p class="text-muted m-0">Manage personnel across Admin, Retail, Technical, and Accounts departments.</p>
+        </div>
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#createEmployeeModal">
+            <i class="bi bi-person-plus me-1"></i> Add Employee
+        </button>
+    </div>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <i class="bi bi-check-circle-fill me-2"></i> @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            <i class="bi bi-exclamation-triangle-fill me-2"></i> @TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <div class="card border-0 shadow-sm rounded-3">
+        <div class="card-body p-0">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th>ID</th>
+                            <th>Employee Name</th>
+                            <th>Department</th>
+                            <th>Email Address</th>
+                            <th>Phone</th>
+                            <th>Assigned Store</th>
+                            <th>Login Account</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var emp in Model)
+                        {
+                            string deptBadge = emp.Department == "Admin" ? "bg-dark" :
+                                               emp.Department == "Technical" ? "bg-primary" :
+                                               emp.Department == "Accounts" ? "bg-success" : "bg-info text-dark";
+                            <tr>
+                                <td>#@emp.EmployeeId</td>
+                                <td class="fw-bold text-dark">@emp.FirstName @emp.LastName</td>
+                                <td><span class="badge @deptBadge">@emp.Department</span></td>
+                                <td>@emp.Email</td>
+                                <td>@emp.Phone</td>
+                                <td>@(emp.Store != null ? emp.Store.StoreName : "Head Office / Central")</td>
+                                <td>
+                                    <span class="badge bg-light text-dark border font-monospace">
+                                        <i class="bi bi-person me-1"></i>@(emp.User != null ? emp.User.Username : "Unlinked")
+                                    </span>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Add Employee -->
+<div class="modal fade" id="createEmployeeModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <form asp-action="CreateEmployee" method="post">
+                @Html.AntiForgeryToken()
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">Add Staff Member & Account</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h6 class="fw-bold text-primary mb-3">1. Personal Information</h6>
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small text-secondary">First Name <span class="text-danger">*</span></label>
+                            <input name="FirstName" class="form-control" placeholder="First Name" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small text-secondary">Last Name <span class="text-danger">*</span></label>
+                            <input name="LastName" class="form-control" placeholder="Last Name" required />
+                        </div>
+                    </div>
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small text-secondary">Work Email <span class="text-danger">*</span></label>
+                            <input name="Email" type="email" class="form-control" placeholder="staff@nexus.com" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small text-secondary">Phone Number <span class="text-danger">*</span></label>
+                            <input name="Phone" class="form-control" placeholder="800-555-0100" required />
+                        </div>
+                    </div>
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small text-secondary">Department <span class="text-danger">*</span></label>
+                            <select name="Department" class="form-select" required>
+                                <option value="Technical">Technical</option>
+                                <option value="Retail">Retail</option>
+                                <option value="Accounts">Accounts</option>
+                                <option value="Admin">Admin</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small text-secondary">Assigned Retail Store</label>
+                            <select name="StoreId" class="form-select">
+                                <option value="">-- None (Head Office / Admin) --</option>
+                                @foreach (var s in stores)
+                                {
+                                    <option value="@s.StoreId">@s.StoreName (@s.City)</option>
+                                }
+                            </select>
+                        </div>
+                    </div>
+
+                    <h6 class="fw-bold text-primary mb-3">2. System Login Account</h6>
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold small text-secondary">Login Username <span class="text-danger">*</span></label>
+                            <input name="username" class="form-control" placeholder="e.g. jsmith" required />
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold small text-secondary">Password <span class="text-danger">*</span></label>
+                            <input name="password" type="password" class="form-control" placeholder="••••••••" required />
+                        </div>
+                        <div class="col-md-4">
+                            <label class="form-label fw-bold small text-secondary">System Role <span class="text-danger">*</span></label>
+                            <select name="roleId" class="form-select" required>
+                                @foreach (var r in roles)
+                                {
+                                    <option value="@r.RoleId">@r.RoleName</option>
+                                }
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-primary fw-bold">Create Employee</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

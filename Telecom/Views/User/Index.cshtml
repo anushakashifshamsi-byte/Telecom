@@ -1,0 +1,192 @@
+@model IEnumerable<Telecom.Models.Plan>
+@{
+    ViewData["Title"] = "Telecom Plans & Services";
+    Layout = "_UserLayout";
+}
+
+<div class="container-xl pt-4">
+    <!-- Hero Banner -->
+    <div class="p-5 mb-5 text-white rounded-4 shadow-sm position-relative overflow-hidden" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #0284c7 100%);">
+        <div class="row align-items-center position-relative" style="z-index: 2;">
+            <div class="col-lg-8">
+                <span class="badge bg-primary bg-opacity-75 text-white px-3 py-2 rounded-pill fw-bold mb-3 border border-light border-opacity-25">
+                    <i class="bi bi-broadcast-pin me-1"></i> HIGH SPEED TELECOMMUNICATION & INTERNET
+                </span>
+                <h1 class="display-5 fw-bold mb-3 text-white">Next-Generation Broadband, Dial-Up & Landline Services</h1>
+                <p class="fs-5 text-light text-opacity-75 mb-4">
+                    Providing high-reliability telecommunication lines across the entire territory. Check line feasibility, order modems & routers, and enjoy bulk corporate discounts up to 100%.
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                    <a asp-controller="User" asp-action="PlaceOrder" class="btn btn-warning btn-lg fw-bold text-dark px-4 rounded-pill shadow-sm">
+                        <i class="bi bi-cart-plus me-1"></i> Apply for Connection
+                    </a>
+                    <a asp-controller="User" asp-action="TrackOrder" class="btn btn-outline-light btn-lg px-4 rounded-pill">
+                        <i class="bi bi-geo-alt me-1"></i> Track Line Status
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center d-none d-lg-block">
+                <div class="p-4 bg-white bg-opacity-10 rounded-circle d-inline-flex border border-white border-opacity-10 shadow-lg">
+                    <i class="bi bi-router display-1 text-white"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features & Corporate Scheme Highlight -->
+    <div class="row g-4 mb-5">
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100 bg-white border-top border-4 border-primary">
+                <div class="d-flex align-items-center mb-3">
+                    <div class="bg-primary bg-opacity-10 text-primary p-3 rounded-3 me-3">
+                        <i class="bi bi-speedometer2 fs-3"></i>
+                    </div>
+                    <div>
+                        <h5 class="fw-bold mb-0">High-Speed Broadband</h5>
+                        <small class="text-muted">Security Deposit: $500</small>
+                    </div>
+                </div>
+                <p class="text-muted small mb-0">
+                    High throughput connectivity powered by modern optical routers and gateways. Suitable for heavy data transfer, streaming, and business operations.
+                </p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100 bg-white border-top border-4 border-warning">
+                <div class="d-flex align-items-center mb-3">
+                    <div class="bg-warning bg-opacity-10 text-dark p-3 rounded-3 me-3">
+                        <i class="bi bi-modem fs-3 text-warning"></i>
+                    </div>
+                    <div>
+                        <h5 class="fw-bold mb-0">Dial-Up Internet</h5>
+                        <small class="text-muted">Security Deposit: $325</small>
+                    </div>
+                </div>
+                <p class="text-muted small mb-0">
+                    VDSL2 and 56K connections with dual phone + internet line testing. Compulsory vendor landline integration for reliable connectivity.
+                </p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 p-4 h-100 bg-white border-top border-4 border-success">
+                <div class="d-flex align-items-center mb-3">
+                    <div class="bg-success bg-opacity-10 text-success p-3 rounded-3 me-3">
+                        <i class="bi bi-telephone-inbound fs-3"></i>
+                    </div>
+                    <div>
+                        <h5 class="fw-bold mb-0">Crystal Voice Landline</h5>
+                        <small class="text-muted">Security Deposit: $250</small>
+                    </div>
+                </div>
+                <p class="text-muted small mb-0">
+                    Dedicated landline telephone infrastructure with low per-minute local, STD, and mobile messaging billing rates.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Corporate Bulk Schemes Banner -->
+    <div class="card border-0 shadow-sm rounded-4 p-4 mb-5 bg-light border border-info border-opacity-25">
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <div class="d-flex align-items-center mb-2">
+                    <span class="badge bg-info text-dark px-3 py-1 rounded-pill fw-bold me-2">ENTERPRISE SCHEMES</span>
+                    <h5 class="fw-bold text-dark mb-0">Corporate Bulk Discount Tiers</h5>
+                </div>
+                <p class="text-muted small mb-0">
+                    Nexus offers substantial advance and security deposit discounts for business offices and corporate entities:
+                </p>
+                <div class="d-flex flex-wrap gap-2 mt-3">
+                    <span class="badge bg-white text-dark border p-2"><strong>10-15 Lines:</strong> 25% Off</span>
+                    <span class="badge bg-white text-dark border p-2"><strong>15-25 Lines:</strong> 50% Off</span>
+                    <span class="badge bg-white text-dark border p-2"><strong>25-50 Lines:</strong> 75% Off</span>
+                    <span class="badge bg-white text-primary border border-primary p-2"><strong>50+ Lines:</strong> 100% Off Base Rental</span>
+                </div>
+            </div>
+            <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                <a asp-controller="User" asp-action="PlaceOrder" class="btn btn-primary rounded-pill px-4 fw-bold">
+                    Inquire Corporate Line <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Filter Buttons & Plans Section -->
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+        <div>
+            <h3 class="fw-bold text-dark mb-1"><i class="bi bi-grid-3x3-gap-fill text-primary me-2"></i>Available Service Plans</h3>
+            <p class="text-muted mb-0">Select your package and apply online or at any registered retail shop.</p>
+        </div>
+        <div class="d-flex gap-2 mt-2 mt-md-0">
+            <a asp-controller="User" asp-action="TrackOrder" class="btn btn-outline-secondary rounded-pill btn-sm px-3">
+                <i class="bi bi-search me-1"></i> Search Existing Line
+            </a>
+        </div>
+    </div>
+
+    <!-- Plans Grid -->
+    <div class="row g-4 mb-5">
+        @if (Model != null && Model.Any())
+        {
+            @foreach (var plan in Model)
+            {
+                string badgeClass = plan.ConnectionType == "B" ? "bg-primary" : (plan.ConnectionType == "T" ? "bg-success" : "bg-warning text-dark");
+                string typeLabel = plan.ConnectionType == "B" ? "Broadband" : (plan.ConnectionType == "T" ? "Telephone" : "Dial-Up");
+                string iconClass = plan.ConnectionType == "B" ? "bi-wifi" : (plan.ConnectionType == "T" ? "bi-telephone" : "bi-modem");
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow-sm rounded-4 h-100 p-4 transition-hover bg-white border border-light">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <span class="badge @badgeClass px-3 py-2 rounded-pill fw-bold">
+                                <i class="bi @iconClass me-1"></i> @typeLabel
+                            </span>
+                            <span class="text-muted small"><i class="bi bi-calendar3 me-1"></i>@plan.ValidityMonths Mo Validity</span>
+                        </div>
+
+                        <h4 class="fw-bold text-dark mb-1">@plan.PlanName</h4>
+                        <div class="text-muted small mb-3">Tier Category: <strong>@plan.PlanType</strong></div>
+
+                        <div class="my-3">
+                            <span class="display-6 fw-bold text-primary">$@plan.RentalCharge</span>
+                            <span class="text-muted">/ month</span>
+                        </div>
+
+                        <ul class="list-unstyled my-3 small border-top border-bottom py-3">
+                            <li class="d-flex justify-content-between py-1">
+                                <span class="text-muted">Security Deposit:</span>
+                                <strong class="text-dark">$@plan.SecurityDeposit</strong>
+                            </li>
+                            <li class="d-flex justify-content-between py-1">
+                                <span class="text-muted">Local Call Rate:</span>
+                                <strong>$@plan.CallRatePerMin / min</strong>
+                            </li>
+                            <li class="d-flex justify-content-between py-1">
+                                <span class="text-muted">STD Call Rate:</span>
+                                <strong>$@(plan.StdratePerMin ?? 0.00m) / min</strong>
+                            </li>
+                            <li class="d-flex justify-content-between py-1">
+                                <span class="text-muted">Mobile SMS:</span>
+                                <strong>$@(plan.MobileMsgRatePerMin ?? 0.00m) / msg</strong>
+                            </li>
+                        </ul>
+
+                        <div class="d-grid mt-auto pt-2">
+                            <a asp-controller="User" asp-action="PlaceOrder" asp-route-planId="@plan.PlanId" class="btn btn-outline-primary fw-bold rounded-pill">
+                                Order This Plan <i class="bi bi-arrow-right ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-12">
+                <div class="alert alert-info text-center py-4 rounded-4">
+                    <i class="bi bi-info-circle fs-3 d-block mb-2"></i>
+                    No plans found. Please check back later.
+                </div>
+            </div>
+        }
+    </div>
+</div>

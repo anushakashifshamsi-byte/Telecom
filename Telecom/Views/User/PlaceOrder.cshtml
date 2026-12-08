@@ -1,0 +1,119 @@
+@{
+    ViewData["Title"] = "Place Service Order";
+    Layout = "_UserLayout";
+    var loggedInCustomer = ViewBag.LoggedInCustomer as Telecom.Models.Customer;
+    var selectedPlan = ViewBag.SelectedPlan as Telecom.Models.Plan;
+}
+
+<div class="container-xl py-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-9">
+            <div class="card border-0 shadow-sm rounded-4 p-4 p-md-5 bg-white">
+                <div class="mb-4 border-bottom pb-3">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                        <span class="badge bg-primary px-3 py-2 rounded-pill fw-bold">NEW SUBSCRIPTION ORDER</span>
+                        @if (loggedInCustomer != null)
+                        {
+                            <span class="badge bg-success bg-opacity-10 text-success border border-success border-opacity-25 px-3 py-2 rounded-pill fw-bold small">
+                                <i class="bi bi-patch-check-fill me-1"></i> Verified Account: @loggedInCustomer.FirstName @loggedInCustomer.LastName
+                            </span>
+                        }
+                    </div>
+                    <h2 class="fw-bold text-dark">Order Telecommunication Service</h2>
+                    <p class="text-muted small mb-0">Submit your application online. Our technical team will verify line feasibility and arrange hardware dispatch.</p>
+                </div>
+
+                <form asp-controller="User" asp-action="PlaceOrder" method="post">
+                    @Html.AntiForgeryToken()
+
+                    <!-- Service Selection -->
+                    <h5 class="fw-bold text-primary mb-3"><i class="bi bi-broadcast me-2"></i>1. Service & Store Selection</h5>
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small text-secondary">Choose Service Plan <span class="text-danger">*</span></label>
+                            <select name="orderInput.PlanId" class="form-select form-select-lg rounded-3" asp-items="ViewBag.Plans" required id="planSelect" onchange="checkPlanType(this)">
+                                <option value="">-- Select Communication Plan --</option>
+                            </select>
+                            <div id="dialUpNotice" class="alert alert-warning py-2 px-3 small rounded-3 mt-2 d-none">
+                                <i class="bi bi-exclamation-triangle-fill me-1 text-warning"></i> <strong>Dial-Up Requirement:</strong> An active Nexus landline telephone connection is mandatory for dial-up activation.
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small text-secondary">Assigned Retail Store <span class="text-danger">*</span></label>
+                            <select name="orderInput.StoreId" class="form-select form-select-lg rounded-3" asp-items="ViewBag.Stores" required>
+                                <option value="">-- Select Nearest Retail Branch --</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Customer Information -->
+                    <h5 class="fw-bold text-primary mb-3"><i class="bi bi-person-vcard me-2"></i>2. Subscriber Information</h5>
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small text-secondary">First Name <span class="text-danger">*</span></label>
+                            <input type="text" name="customerInput.FirstName" class="form-control" value="@loggedInCustomer?.FirstName" placeholder="Enter first name" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small text-secondary">Last Name <span class="text-danger">*</span></label>
+                            <input type="text" name="customerInput.LastName" class="form-control" value="@loggedInCustomer?.LastName" placeholder="Enter last name" required />
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small text-secondary">CNIC / Passport Number <span class="text-danger">*</span></label>
+                            <input type="text" name="customerInput.CnicOrPassport" class="form-control" value="@loggedInCustomer?.CnicOrPassport" placeholder="e.g. 12345-6789012-3" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small text-secondary">3-Digit City Code <span class="text-danger">*</span></label>
+                            <input type="text" name="customerInput.CityCode" class="form-control" maxlength="3" value="@(loggedInCustomer?.CityCode ?? "001")" placeholder="e.g. 001" required />
+                            <div class="form-text small">City code format: 001 (New York), 002 (Chicago), 003 (Los Angeles).</div>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small text-secondary">Email Address <span class="text-danger">*</span></label>
+                            <input type="email" name="customerInput.Email" class="form-control" value="@loggedInCustomer?.Email" placeholder="name@domain.com" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold small text-secondary">Contact Phone <span class="text-danger">*</span></label>
+                            <input type="tel" name="customerInput.Phone" class="form-control" value="@loggedInCustomer?.Phone" placeholder="e.g. 555-0123" required />
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label fw-bold small text-secondary">Installation Address <span class="text-danger">*</span></label>
+                        <textarea name="customerInput.Address" class="form-control" rows="2" placeholder="Full premises address where line connection will be installed" required>@loggedInCustomer?.Address</textarea>
+                    </div>
+
+                    <div class="alert alert-light border small text-muted mb-4 rounded-3">
+                        <i class="bi bi-shield-check text-success me-1"></i>
+                        Upon submission, your application will receive a unique 11-digit tracking ID (e.g., <code>B0000000001</code>). Technical staff will schedule line feasibility before hardware dispatch.
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <a asp-controller="User" asp-action="Index" class="btn btn-light text-muted rounded-pill px-4">
+                            <i class="bi bi-arrow-left me-1"></i> Back to Plans
+                        </a>
+                        <button type="submit" class="btn btn-primary btn-lg px-5 fw-bold rounded-pill shadow-sm">
+                            Submit Order <i class="bi bi-send-check ms-1"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function checkPlanType(select) {
+        var selectedText = select.options[select.selectedIndex]?.text || '';
+        var notice = document.getElementById('dialUpNotice');
+        if (selectedText.toLowerCase().includes('dial')) {
+            notice.classList.remove('d-none');
+        } else {
+            notice.classList.add('d-none');
+        }
+    }
+</script>

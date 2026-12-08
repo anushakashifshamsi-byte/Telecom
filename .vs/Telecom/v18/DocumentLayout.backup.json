@@ -1,0 +1,264 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|c:\\users\\classic laptop\\onedrive\\documents\\telecom\\telecom\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|solutionrelative:telecom\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|c:\\users\\classic laptop\\onedrive\\documents\\telecom\\telecom\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|solutionrelative:telecom\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|c:\\users\\classic laptop\\onedrive\\documents\\telecom\\telecom\\models\\nexusdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|solutionrelative:telecom\\models\\nexusdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|c:\\users\\classic laptop\\onedrive\\documents\\telecom\\telecom\\views\\home\\inventory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|solutionrelative:telecom\\views\\home\\inventory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|c:\\users\\classic laptop\\onedrive\\documents\\telecom\\telecom\\views\\shared\\_userlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|solutionrelative:telecom\\views\\shared\\_userlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|c:\\users\\classic laptop\\onedrive\\documents\\telecom\\telecom\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|solutionrelative:telecom\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|c:\\users\\classic laptop\\onedrive\\documents\\telecom\\telecom\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|solutionrelative:telecom\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|c:\\users\\classic laptop\\onedrive\\documents\\telecom\\telecom\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|solutionrelative:telecom\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|c:\\users\\classic laptop\\onedrive\\documents\\telecom\\telecom\\views\\home\\manageemployees.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|solutionrelative:telecom\\views\\home\\manageemployees.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|c:\\users\\classic laptop\\onedrive\\documents\\telecom\\telecom\\views\\home\\managevendors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|solutionrelative:telecom\\views\\home\\managevendors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|c:\\users\\classic laptop\\onedrive\\documents\\telecom\\telecom\\views\\home\\managestores.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|solutionrelative:telecom\\views\\home\\managestores.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|c:\\users\\classic laptop\\onedrive\\documents\\telecom\\telecom\\views\\home\\billinglist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|solutionrelative:telecom\\views\\home\\billinglist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|c:\\users\\classic laptop\\onedrive\\documents\\telecom\\telecom\\views\\home\\manageplans.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|solutionrelative:telecom\\views\\home\\manageplans.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|c:\\users\\classic laptop\\onedrive\\documents\\telecom\\telecom\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|solutionrelative:telecom\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|c:\\users\\classic laptop\\onedrive\\documents\\telecom\\telecom\\controllers\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2D87C68-749D-4807-A10D-6C02EA221BEA}|Telecom\\Telecom.csproj|solutionrelative:telecom\\controllers\\auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\appsettings.json",
+              "RelativeDocumentMoniker": "Telecom\\appsettings.json",
+              "ToolTip": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\appsettings.json*",
+              "RelativeToolTip": "Telecom\\appsettings.json*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-10-11T13:10:42.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Program.cs",
+              "RelativeDocumentMoniker": "Telecom\\Program.cs",
+              "ToolTip": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Program.cs*",
+              "RelativeToolTip": "Telecom\\Program.cs*",
+              "ViewState": "AgIAADwAAACAl5mZmdkgwBAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-11T13:10:04.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Inventory.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Home\\Inventory.cshtml",
+              "RelativeDocumentMoniker": "Telecom\\Views\\Home\\Inventory.cshtml",
+              "ToolTip": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Home\\Inventory.cshtml",
+              "RelativeToolTip": "Telecom\\Views\\Home\\Inventory.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAUwGMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-26T17:11:56.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManageEmployees.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Home\\ManageEmployees.cshtml",
+              "RelativeDocumentMoniker": "Telecom\\Views\\Home\\ManageEmployees.cshtml",
+              "ToolTip": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Home\\ManageEmployees.cshtml",
+              "RelativeToolTip": "Telecom\\Views\\Home\\ManageEmployees.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswBkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-26T17:10:07.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ManageVendors.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Home\\ManageVendors.cshtml",
+              "RelativeDocumentMoniker": "Telecom\\Views\\Home\\ManageVendors.cshtml",
+              "ToolTip": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Home\\ManageVendors.cshtml",
+              "RelativeToolTip": "Telecom\\Views\\Home\\ManageVendors.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-26T17:05:14.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Telecom\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Telecom\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswB0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-26T16:21:26.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NexusDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Models\\NexusDbContext.cs",
+              "RelativeDocumentMoniker": "Telecom\\Models\\NexusDbContext.cs",
+              "ToolTip": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Models\\NexusDbContext.cs",
+              "RelativeToolTip": "Telecom\\Models\\NexusDbContext.cs",
+              "ViewState": "AgIAADsAAAAAYmZmZmYGwDEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-26T16:05:26.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_UserLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Shared\\_UserLayout.cshtml",
+              "RelativeDocumentMoniker": "Telecom\\Views\\Shared\\_UserLayout.cshtml",
+              "ToolTip": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Shared\\_UserLayout.cshtml",
+              "RelativeToolTip": "Telecom\\Views\\Shared\\_UserLayout.cshtml",
+              "ViewState": "AgIAAIwBAAAAAAAAAAAqwKUBAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-10T09:57:27.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Telecom\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Telecom\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-26T14:47:16.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Telecom\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Telecom\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAAEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-26T14:19:19.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ManageStores.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Home\\ManageStores.cshtml",
+              "RelativeDocumentMoniker": "Telecom\\Views\\Home\\ManageStores.cshtml",
+              "ToolTip": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Home\\ManageStores.cshtml",
+              "RelativeToolTip": "Telecom\\Views\\Home\\ManageStores.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-26T16:55:37.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BillingList.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Home\\BillingList.cshtml",
+              "RelativeDocumentMoniker": "Telecom\\Views\\Home\\BillingList.cshtml",
+              "ToolTip": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Home\\BillingList.cshtml",
+              "RelativeToolTip": "Telecom\\Views\\Home\\BillingList.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-26T16:32:42.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ManagePlans.cshtml",
+              "DocumentMoniker": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Home\\ManagePlans.cshtml",
+              "RelativeDocumentMoniker": "Telecom\\Views\\Home\\ManagePlans.cshtml",
+              "ToolTip": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Views\\Home\\ManagePlans.cshtml",
+              "RelativeToolTip": "Telecom\\Views\\Home\\ManagePlans.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-26T16:25:35.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Telecom\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Telecom\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAcwBQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-26T15:04:31.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "auth.cs",
+              "DocumentMoniker": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Controllers\\auth.cs",
+              "RelativeDocumentMoniker": "Telecom\\Controllers\\auth.cs",
+              "ToolTip": "C:\\Users\\Classic Laptop\\OneDrive\\Documents\\Telecom\\Telecom\\Controllers\\auth.cs",
+              "RelativeToolTip": "Telecom\\Controllers\\auth.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-26T14:50:20.686Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

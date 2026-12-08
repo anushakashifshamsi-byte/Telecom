@@ -1,0 +1,478 @@
+@using System.Security.Claims
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Nexus Telecom</title>
+
+    <link rel="icon" type="image/png" href="~/assets/images/favicon.ico" />
+
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="~/assets/libs/bootstrap/css/bootstrap.min.css" />
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="~/assets/libs/bootstrap-icons/bootstrap-icons.css" />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="~/assets/css/main.css" />
+
+    <style>
+        :root {
+            --nexus-primary: #0d6efd;
+            --nexus-primary-dark: #0a58ca;
+            --nexus-navy: #0f172a;
+            --nexus-card-bg: #ffffff;
+            --nexus-body-bg: #f8fafc;
+        }
+
+        body.user-panel-body {
+            background-color: var(--nexus-body-bg);
+            color: #334155;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Modernized User Navbar */
+        .nexus-user-navbar {
+            background: #ffffff;
+            border-bottom: 1px solid #e2e8f0;
+            box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+            padding: 0.65rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1030;
+        }
+
+        .nexus-brand {
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            color: var(--nexus-navy);
+            display: inline-flex;
+            align-items: center;
+            text-decoration: none;
+            gap: 10px;
+            white-space: nowrap;
+        }
+
+        .nexus-brand-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 38px;
+            height: 38px;
+            background: linear-gradient(135deg, #0d6efd, #0284c7);
+            color: #ffffff;
+            border-radius: 9px;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 10px rgba(13, 110, 253, 0.25);
+            flex-shrink: 0;
+        }
+
+        .nexus-nav-link {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: #334155;
+            padding: 0.45rem 0.75rem !important;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            white-space: nowrap !important;
+            gap: 0.45rem;
+            line-height: 1.2;
+        }
+
+        .nexus-nav-link i {
+            font-size: 1.05rem;
+            line-height: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .nexus-nav-link:hover {
+            color: var(--nexus-primary);
+            background-color: #f1f5f9;
+        }
+
+        .nexus-nav-link.active {
+            color: var(--nexus-primary) !important;
+            background-color: #eff6ff !important;
+        }
+
+        .nexus-nav-search {
+            position: relative;
+            max-width: 190px;
+        }
+
+        .nexus-nav-search input {
+            border-radius: 20px;
+            padding-left: 2rem;
+            padding-right: 0.75rem;
+            height: 35px;
+            font-size: 0.82rem;
+            border: 1px solid #cbd5e1;
+            background-color: #f8fafc;
+        }
+
+        .nexus-nav-search input:focus {
+            background-color: #ffffff;
+            border-color: var(--nexus-primary);
+            box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
+        }
+
+        .nexus-nav-search i {
+            position: absolute;
+            left: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #94a3b8;
+            font-size: 0.8rem;
+        }
+
+        /* User Main Container */
+        .user-main-content {
+            flex: 1 0 auto;
+            padding-bottom: 3.5rem;
+        }
+
+        /* Modernized User Footer */
+        .nexus-user-footer {
+            flex-shrink: 0;
+            background-color: #0f172a;
+            color: #94a3b8;
+            padding-top: 4rem;
+            border-top: 1px solid #1e293b;
+        }
+
+        .nexus-user-footer h6 {
+            color: #f8fafc;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 1.25rem;
+            font-size: 0.95rem;
+        }
+
+        .nexus-user-footer a {
+            color: #94a3b8;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .nexus-user-footer a:hover {
+            color: #38bdf8;
+        }
+
+        .nexus-user-footer .footer-bottom-bar {
+            border-top: 1px solid #1e293b;
+            padding: 1.5rem 0;
+            margin-top: 3.5rem;
+            font-size: 0.85rem;
+        }
+
+        /* Page Loading Bar */
+        #pageLoadingBar {
+            position: fixed;
+            top: 0; left: 0;
+            height: 3px;
+            width: 0%;
+            background: linear-gradient(90deg, #0d6efd, #38bdf8, #0d6efd);
+            background-size: 200% auto;
+            box-shadow: 0 0 10px rgba(13, 110, 253, 0.7);
+            z-index: 9999999;
+            opacity: 0;
+            transition: width 0.35s cubic-bezier(0.1, 0.85, 0.25, 1), opacity 0.2s ease;
+            pointer-events: none;
+        }
+        #pageLoadingBar.active { opacity: 1; animation: shimmer 1.2s linear infinite; }
+        @@keyframes shimmer { 0% { background-position: 0% center; } 100% { background-position: 200% center; } }
+
+        #pageLoadingSpinner {
+            position: fixed;
+            bottom: 24px; right: 24px;
+            width: 36px; height: 36px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.95);
+            box-shadow: 0 4px 18px rgba(13,110,253,0.2);
+            border: 1px solid #e2e8f0;
+            display: flex; align-items: center; justify-content: center;
+            z-index: 9999999;
+            opacity: 0; pointer-events: none;
+            transform: scale(0.7);
+            transition: opacity 0.22s ease, transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        #pageLoadingSpinner.active { opacity: 1; transform: scale(1); }
+        #pageLoadingSpinner .spinner-border-sm { width: 16px; height: 16px; border-width: 2px; color: #0d6efd; }
+
+        /* Page entrance fade */
+        .user-main-content { animation: userPageFade 0.28s cubic-bezier(0.16, 1, 0.3, 1) both; }
+        @@keyframes userPageFade {
+            from { opacity: 0.4; transform: translateY(5px); }
+            to   { opacity: 1;   transform: translateY(0);   }
+        }
+    </style>
+
+    @RenderSection("Styles", required: false)
+</head>
+
+<body class="user-panel-body">
+    @{
+        var isAuthenticated = User.Identity?.IsAuthenticated ?? false;
+        var userRole = User.FindFirst(ClaimTypes.Role)?.Value ?? "Guest";
+        var displayName = User.FindFirst("DisplayName")?.Value ?? User.Identity?.Name ?? "Subscriber";
+        var isCustomer = userRole.Equals("Customer", StringComparison.OrdinalIgnoreCase);
+        var isStaff = userRole == "Admin" || userRole == "Technical" || userRole == "Retail" || userRole == "Accounts";
+    }
+
+    <!-- Global Loading Progress Bar & Spinner -->
+    <div id="pageLoadingBar"></div>
+    <div id="pageLoadingSpinner"><div class="spinner-border spinner-border-sm" role="status"></div></div>
+
+    <!-- ============================================== -->
+    <!-- MODERNIZED USER NAVBAR                         -->
+    <!-- ============================================== -->
+    <header class="nexus-user-navbar">
+        <div class="container-fluid px-3 px-lg-4 px-xl-5" style="max-width: 1440px;">
+            <nav class="navbar navbar-expand-lg navbar-light p-0">
+                <!-- Brand Logo -->
+                <a class="nexus-brand" asp-controller="User" asp-action="Index">
+                    <span class="nexus-brand-icon">
+                        <i class="bi bi-broadcast-pin"></i>
+                    </span>
+                    <span class="d-inline-flex flex-column text-start" style="line-height: 1;">
+                        <span class="fw-bolder text-dark" style="font-size: 1.15rem; letter-spacing: -0.3px;">NEXUS</span>
+                        <span class="text-primary fw-bold" style="font-size: 0.68rem; letter-spacing: 2px; margin-top: 2px;">TELECOM</span>
+                    </span>
+                </a>
+
+                <!-- Mobile Hamburger Toggle -->
+                <button class="navbar-toggler border-0 shadow-none ms-auto me-2" type="button" data-bs-toggle="collapse" data-bs-target="#userNavbarMenu">
+                    <i class="bi bi-list fs-2 text-dark"></i>
+                </button>
+
+                <!-- Navbar Links & Actions -->
+                <div class="collapse navbar-collapse" id="userNavbarMenu">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-1 gap-xl-2 align-items-center">
+                        <li class="nav-item">
+                            <a class="nexus-nav-link" asp-controller="User" asp-action="Index">
+                                <i class="bi bi-grid-3x3-gap text-primary"></i>
+                                <span>Plans & Packages</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nexus-nav-link" asp-controller="User" asp-action="PlaceOrder">
+                                <i class="bi bi-cart-plus text-success"></i>
+                                <span>Order Connection</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nexus-nav-link" asp-controller="User" asp-action="TrackOrder">
+                                <i class="bi bi-search text-info"></i>
+                                <span>Track Order / Line</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nexus-nav-link" asp-controller="User" asp-action="Dashboard">
+                                <i class="bi bi-person-workspace text-warning"></i>
+                                <span>Customer Portal</span>
+                            </a>
+                        </li>
+                    </ul>
+
+                    <!-- Quick Track Search Form -->
+                    <form method="get" asp-controller="User" asp-action="TrackOrder" class="nexus-nav-search d-none d-xl-block me-3">
+                        <i class="bi bi-search"></i>
+                        <input type="text" name="query" class="form-control" placeholder="Track Order / ID..." />
+                    </form>
+
+                    <!-- User Action Area -->
+                    <div class="d-flex align-items-center gap-2 mt-3 mt-lg-0">
+                        @if (isAuthenticated && isCustomer)
+                        {
+                            <!-- Authenticated Customer Dropdown -->
+                            <div class="dropdown">
+                                <button class="btn btn-outline-primary dropdown-toggle rounded-pill px-3 py-1 d-flex align-items-center gap-2" type="button" data-bs-toggle="dropdown">
+                                    <i class="bi bi-person-circle fs-5"></i>
+                                    <span class="fw-bold small">@displayName</span>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0 rounded-3 mt-2">
+                                    <li class="px-3 py-2 border-bottom">
+                                        <div class="small fw-bold text-dark">@displayName</div>
+                                        <span class="badge bg-primary text-white" style="font-size: 0.7rem;">Subscriber</span>
+                                    </li>
+                                    <li><a class="dropdown-item py-2" asp-controller="User" asp-action="Dashboard"><i class="bi bi-speedometer2 me-2 text-primary"></i>My Subscriptions</a></li>
+                                    <li><a class="dropdown-item py-2" asp-controller="User" asp-action="PlaceOrder"><i class="bi bi-plus-circle me-2 text-success"></i>New Order</a></li>
+                                    <li><a class="dropdown-item py-2" asp-controller="User" asp-action="TrackOrder"><i class="bi bi-geo-alt me-2 text-info"></i>Track Status</a></li>
+                                    <li><hr class="dropdown-divider my-1"></li>
+                                    <li><a class="dropdown-item py-2 text-danger fw-bold" asp-controller="Auth" asp-action="Logout"><i class="bi bi-box-arrow-right me-2"></i>Sign Out</a></li>
+                                </ul>
+                            </div>
+                        }
+                        else
+                        {
+                            <!-- Customer Sign In & Registration Buttons -->
+                            <a asp-controller="Auth" asp-action="CustomerLogin" class="btn btn-primary rounded-pill px-3 py-1 fw-bold small">
+                                <i class="bi bi-box-arrow-in-right me-1"></i> Customer Login
+                            </a>
+                            <a asp-controller="Auth" asp-action="Register" class="btn btn-outline-secondary rounded-pill px-3 py-1 fw-bold small">
+                                Register
+                            </a>
+                        }
+
+                        <!-- Back-Office shortcut only if an employee is logged in -->
+                        @if (isStaff)
+                        {
+                            <a asp-controller="Home" asp-action="Index" class="btn btn-dark rounded-pill px-3 py-1 fw-bold small ms-1" title="Go to Operations Back-Office">
+                                <i class="bi bi-gear-wide-connected me-1"></i> Staff Panel
+                            </a>
+                        }
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============================================== -->
+    <!-- MAIN CONTENT VIEW                              -->
+    <!-- ============================================== -->
+    <main class="user-main-content">
+        @RenderBody()
+    </main>
+
+    <!-- ============================================== -->
+    <!-- MODERNIZED USER FOOTER                         -->
+    <!-- ============================================== -->
+    <footer class="nexus-user-footer">
+        <div class="container-xl">
+            <div class="row g-4">
+                <!-- Col 1: Telecom Intro & Contacts -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="d-flex align-items-center mb-3">
+                        <span class="nexus-brand-icon me-2" style="width: 36px; height: 36px; font-size: 1.1rem;">
+                            <i class="bi bi-broadcast-pin"></i>
+                        </span>
+                        <h5 class="fw-bold text-white mb-0">NEXUS TELECOM</h5>
+                    </div>
+                    <p class="small text mb-3" style="line-height: 1.6;">
+                        Nexus Communication System delivers mission-critical Dial-Up, High-Speed Broadband Fiber, and Landline Telephone services across all territories with 99.9% uptime.
+                    </p>
+                    <div class="small text-light">
+                        <div class="mb-1"><i class="bi bi-telephone-fill text-primary me-2"></i> <strong>24/7 Helpline:</strong> (800) 555-NEXUS</div>
+                        <div><i class="bi bi-envelope-fill text-primary me-2"></i> <strong>Support:</strong> support@nexus.com</div>
+                    </div>
+                </div>
+
+                <!-- Col 2: Services & Plans -->
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h6>SERVICES</h6>
+                    <ul class="list-unstyled small d-flex flex-column gap-2 mb-0">
+                        <li><a asp-controller="User" asp-action="Index"><i class="bi bi-chevron-right me-1 text-primary"></i> Broadband Fiber</a></li>
+                        <li><a asp-controller="User" asp-action="Index"><i class="bi bi-chevron-right me-1 text-primary"></i> Dial-Up Internet</a></li>
+                        <li><a asp-controller="User" asp-action="Index"><i class="bi bi-chevron-right me-1 text-primary"></i> Landline Telephony</a></li>
+                        <li><a asp-controller="User" asp-action="Index"><i class="bi bi-chevron-right me-1 text-primary"></i> Corporate Schemes</a></li>
+                        <li><a asp-controller="User" asp-action="PlaceOrder"><i class="bi bi-chevron-right me-1 text-primary"></i> Apply for Line</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Subscriber Links -->
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h6>SUBSCRIBER</h6>
+                    <ul class="list-unstyled small d-flex flex-column gap-2 mb-0">
+                        <li><a asp-controller="User" asp-action="Dashboard"><i class="bi bi-chevron-right me-1 text-primary"></i> Customer Portal</a></li>
+                        <li><a asp-controller="User" asp-action="TrackOrder"><i class="bi bi-chevron-right me-1 text-primary"></i> Track Order Status</a></li>
+                        <li><a asp-controller="Auth" asp-action="CustomerLogin"><i class="bi bi-chevron-right me-1 text-primary"></i> Subscriber Sign In</a></li>
+                        <li><a asp-controller="Auth" asp-action="Register"><i class="bi bi-chevron-right me-1 text-primary"></i> Register Account</a></li>
+                        <li><a asp-controller="User" asp-action="PlaceOrder"><i class="bi bi-chevron-right me-1 text-primary"></i> Apply for Line</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Retail Stores Network -->
+                <div class="col-lg-4 col-md-6">
+                    <h6>RETAIL STORES NETWORK</h6>
+                    <p class="small text mb-2">
+                        Visit our retail shop outlets to place orders, verify line feasibility, and pay invoices in person.
+                    </p>
+                    <div class="small text-light d-flex flex-column gap-2">
+                        <div class="p-2 rounded bg-dark border border-secondary border-opacity-25">
+                            <span class="badge bg-primary me-1">001</span> <strong>New York Flagship:</strong> 100 Broadway, NY (212-555-0101)
+                        </div>
+                        <div class="p-2 rounded bg-dark border border-secondary border-opacity-25">
+                            <span class="badge bg-primary me-1">002</span> <strong>Chicago Central:</strong> 200 Michigan Ave, IL (312-555-0102)
+                        </div>
+                        <div class="p-2 rounded bg-dark border border-secondary border-opacity-25">
+                            <span class="badge bg-primary me-1">003</span> <strong>LA Westside:</strong> 300 Sunset Blvd, CA (213-555-0103)
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom Bar -->
+            <div class="footer-bottom-bar d-flex flex-wrap justify-content-between align-items-center">
+                <div class="text">
+                    &copy; 2026 Nexus Communication System &bull; All Rights Reserved.
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                    <span class="text small"><i class="bi bi-database me-1"></i> NexusDB (SHAYAN\SQLEXPRESS)</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 Bundle JS -->
+    <script src="~/assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Page Loading Animation -->
+    <script>
+        (function () {
+            var bar = document.getElementById('pageLoadingBar');
+            var spinner = document.getElementById('pageLoadingSpinner');
+
+            function startLoading() {
+                if (!bar) return;
+                bar.classList.add('active');
+                if (spinner) spinner.classList.add('active');
+                bar.style.width = '30%';
+                setTimeout(function () { if (bar) bar.style.width = '65%'; }, 150);
+                setTimeout(function () { if (bar) bar.style.width = '88%'; }, 450);
+            }
+
+            function finishLoading() {
+                if (!bar) return;
+                bar.style.width = '100%';
+                setTimeout(function () {
+                    bar.classList.remove('active');
+                    if (spinner) spinner.classList.remove('active');
+                    setTimeout(function () { bar.style.width = '0%'; }, 250);
+                }, 180);
+            }
+
+            window.addEventListener('load', finishLoading);
+            window.addEventListener('pageshow', finishLoading);
+
+            document.addEventListener('click', function (e) {
+                var anchor = e.target.closest('a');
+                if (!anchor) return;
+                var href = anchor.getAttribute('href');
+                var target = anchor.getAttribute('target');
+                if (!href || href.startsWith('#') || href.startsWith('javascript:') || target === '_blank') return;
+                if (anchor.hasAttribute('download') || anchor.hasAttribute('data-bs-toggle') || anchor.hasAttribute('data-bs-target')) return;
+                startLoading();
+            });
+
+            document.addEventListener('submit', function (e) {
+                if (e.target.getAttribute('target') === '_blank') return;
+                startLoading();
+            });
+        })();
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

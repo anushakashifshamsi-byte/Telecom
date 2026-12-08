@@ -1,0 +1,353 @@
+@model Telecom.Models.Customer
+@{
+    ViewData["Title"] = "Customer Portal";
+    Layout = "_UserLayout";
+}
+
+<div class="container-xl pt-4">
+    <!-- Welcome Header -->
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+        <div>
+            <h2 class="fw-bold text-primary mb-1">
+                <i class="bi bi-person-circle me-2"></i>Welcome, @Model.FirstName @Model.LastName
+            </h2>
+            <p class="text-muted mb-0">Subscriber ID: #@Model.CustomerId | City: @Model.CityCode | CNIC: @Model.CnicOrPassport</p>
+        </div>
+        <div class="d-flex gap-2 mt-2 mt-md-0">
+            <a asp-controller="User" asp-action="PlaceOrder" class="btn btn-primary">
+                <i class="bi bi-plus-lg me-1"></i> New Service Order
+            </a>
+            <a asp-controller="User" asp-action="TrackOrder" class="btn btn-outline-secondary">
+                <i class="bi bi-search me-1"></i> Track Line / Order
+            </a>
+        </div>
+    </div>
+
+    @if (TempData["FeedbackSuccess"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <i class="bi bi-check-circle-fill me-2"></i> @TempData["FeedbackSuccess"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <!-- Quick Metrics Row -->
+    <div class="row g-3 mb-4">
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 p-3 bg-white">
+                <div class="d-flex align-items-center">
+                    <div class="p-3 bg-primary bg-opacity-10 text-primary rounded-circle me-3">
+                        <i class="bi bi-router-fill fs-3"></i>
+                    </div>
+                    <div>
+                        <div class="text-muted small">Active Connections</div>
+                        <h3 class="fw-bold mb-0">@Model.Connections.Count(c => c.Status == "Active")</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 p-3 bg-white">
+                <div class="d-flex align-items-center">
+                    <div class="p-3 bg-warning bg-opacity-10 text-warning rounded-circle me-3">
+                        <i class="bi bi-clock-history fs-3"></i>
+                    </div>
+                    <div>
+                        <div class="text-muted small">Orders Placed</div>
+                        <h3 class="fw-bold mb-0">@Model.Orders.Count</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-3 p-3 bg-white">
+                <div class="d-flex align-items-center">
+                    <div class="p-3 bg-info bg-opacity-10 text-info rounded-circle me-3">
+                        <i class="bi bi-receipt-cutoff fs-3"></i>
+                    </div>
+                    <div>
+                        <div class="text-muted small">Total Invoices</div>
+                        <h3 class="fw-bold mb-0">@Model.Connections.SelectMany(c => c.Bills).Count()</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <!-- Left: Active Lines & Invoices -->
+        <div class="col-lg-8">
+            <!-- Active Connections -->
+            <div class="card border-0 shadow-sm rounded-4 mb-4">
+                <div class="card-header bg-white border-0 py-3 d-flex justify-content-between align-items-center">
+                    <h5 class="fw-bold text-dark mb-0"><i class="bi bi-broadcast text-primary me-2"></i>My Subscribed Lines</h5>
+                    <span class="badge bg-light text-dark">@Model.Connections.Count Total</span>
+                </div>
+                <div class="card-body p-0">
+                    @if (Model.Connections.Any())
+                    {
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Account ID</th>
+                                        <th>Service Plan</th>
+                                        <th>Assigned Hardware</th>
+                                        <th>Activation Date</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var conn in Model.Connections)
+                                    {
+                                        <tr>
+                                            <td>
+                                                <strong class="text-primary font-monospace">@conn.AccountId</strong>
+                                            </td>
+                                            <td>
+                                                <div class="fw-bold">@conn.Plan?.PlanName</div>
+                                                <div class="small text-muted">$@conn.Plan?.RentalCharge / mo</div>
+                                            </td>
+                                            <td>
+                                                @(conn.Product != null ? conn.Product.ProductName : "Standard Line / Customer Premise")
+                                            </td>
+                                            <td class="small text-muted">
+                                                @(conn.ActivationDate?.ToString("MMM dd, yyyy") ?? "Active")
+                                            </td>
+                                            <td>
+                                                <span class="badge bg-success">@conn.Status</span>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="p-4 text-center text-muted">
+                            <i class="bi bi-wifi-off fs-2 d-block mb-2"></i>
+                            No active connections yet. Once your order feasibility is approved and hardware dispatched, your line will appear here.
+                        </div>
+                    }
+                </div>
+            </div>
+
+            <!-- Invoices & Billing History -->
+            <div class="card border-0 shadow-sm rounded-4 mb-4">
+                <div class="card-header bg-white border-0 py-3">
+                    <h5 class="fw-bold text-dark mb-0"><i class="bi bi-receipt text-primary me-2"></i>Invoices & Billing History</h5>
+                </div>
+                <div class="card-body p-0">
+                    @{
+                        var allBills = Model.Connections.SelectMany(c => c.Bills).OrderByDescending(b => b.BillId).ToList();
+                    }
+                    @if (allBills.Any())
+                    {
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Bill #</th>
+                                        <th>Billing Period</th>
+                                        <th>Base Rental</th>
+                                        <th>Usage / Replacement</th>
+                                        <th>Govt Tax (12.24%)</th>
+                                        <th>Total Due</th>
+                                        <th>Due Date</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var bill in allBills)
+                                    {
+                                        <tr>
+                                            <td><strong>#@bill.BillId</strong></td>
+                                            <td class="small">@bill.BillingPeriodStart to @bill.BillingPeriodEnd</td>
+                                            <td>$@bill.BaseRental</td>
+                                            <td class="small">$@((bill.CallUsageCharges ?? 0) + (bill.ReplacementCharges ?? 0))</td>
+                                            <td class="small text-muted">$@(bill.ServiceTax.HasValue ? bill.ServiceTax.Value.ToString("F2") : "0.00")</td>
+                                            <td><strong>$@(bill.TotalAmount.HasValue ? bill.TotalAmount.Value.ToString("F2") : bill.BaseRental.ToString("F2"))</strong></td>
+                                            <td class="small text-muted">@bill.DueDate</td>
+                                            <td>
+                                                @if (bill.BillingStatus == "Paid")
+                                                {
+                                                    <span class="badge bg-success">Paid</span>
+                                                }
+                                                else
+                                                {
+                                                    <span class="badge bg-danger">@bill.BillingStatus</span>
+                                                }
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="p-4 text-center text-muted">
+                            <i class="bi bi-cash-stack fs-2 d-block mb-2"></i>
+                            No bills generated yet. Monthly statements are generated by the Accounts department.
+                        </div>
+                    }
+                </div>
+            </div>
+
+            <!-- Orders Tracking History -->
+            <div class="card border-0 shadow-sm rounded-4">
+                <div class="card-header bg-white border-0 py-3">
+                    <h5 class="fw-bold text-dark mb-0"><i class="bi bi-clock-history text-primary me-2"></i>Submitted Orders History</h5>
+                </div>
+                <div class="card-body p-0">
+                    @if (Model.Orders.Any())
+                    {
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Order Tracking ID</th>
+                                        <th>Plan</th>
+                                        <th>Retail Branch</th>
+                                        <th>Order Date</th>
+                                        <th>Feasibility</th>
+                                        <th>Order Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var ord in Model.Orders.OrderByDescending(o => o.OrderId))
+                                    {
+                                        <tr>
+                                            <td>
+                                                <a asp-controller="User" asp-action="TrackOrder" asp-route-query="@ord.CustomOrderId" class="fw-bold font-monospace text-primary text-decoration-none">
+                                                    @ord.CustomOrderId
+                                                </a>
+                                            </td>
+                                            <td>@ord.Plan?.PlanName</td>
+                                            <td>@(ord.Store != null ? ord.Store.StoreName : "N/A")</td>
+                                            <td class="small text-muted">@(ord.OrderDate?.ToString("MMM dd, yyyy") ?? "-")</td>
+                                            <td>
+                                                @if (ord.FeasibilityStatus == "Feasible")
+                                                {
+                                                    <span class="badge bg-success">Feasible</span>
+                                                }
+                                                else if (ord.FeasibilityStatus == "Not Feasible")
+                                                {
+                                                    <span class="badge bg-danger">Not Feasible</span>
+                                                }
+                                                else
+                                                {
+                                                    <span class="badge bg-warning text-dark">Pending</span>
+                                                }
+                                            </td>
+                                            <td>
+                                                <span class="badge bg-info text-dark">@ord.OrderStatus</span>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="p-4 text-center text-muted">
+                            <i class="bi bi-inbox fs-2 d-block mb-2"></i>
+                            No orders on record.
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <!-- Right: Profile & Feedback / Support Enquiry -->
+        <div class="col-lg-4">
+            <!-- Profile Overview Card -->
+            <div class="card border-0 shadow-sm rounded-4 mb-4">
+                <div class="card-body p-4">
+                    <h5 class="fw-bold text-dark mb-3"><i class="bi bi-person-lines-fill text-primary me-2"></i>Account Profile</h5>
+                    <ul class="list-unstyled mb-0 small">
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <span class="text-muted">Full Name:</span>
+                            <span class="fw-bold">@Model.FirstName @Model.LastName</span>
+                        </li>
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <span class="text-muted">Email:</span>
+                            <span class="fw-bold">@Model.Email</span>
+                        </li>
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <span class="text-muted">Phone:</span>
+                            <span class="fw-bold">@Model.Phone</span>
+                        </li>
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <span class="text-muted">CNIC/Passport:</span>
+                            <span class="fw-bold">@Model.CnicOrPassport</span>
+                        </li>
+                        <li class="py-2 border-bottom d-flex justify-content-between">
+                            <span class="text-muted">City Code:</span>
+                            <span class="badge bg-secondary">@Model.CityCode</span>
+                        </li>
+                        <li class="pt-2">
+                            <span class="text-muted d-block mb-1">Premises Address:</span>
+                            <span class="text-dark">@Model.Address</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Feedback & Enquiry Submission -->
+            <div class="card border-0 shadow-sm rounded-4 mb-4">
+                <div class="card-body p-4">
+                    <h5 class="fw-bold text-dark mb-2"><i class="bi bi-chat-left-dots text-primary me-2"></i>Support & Feedback</h5>
+                    <p class="text-muted small mb-3">Have questions about your line, speed, or billing? Submit an enquiry directly to support.</p>
+
+                    <form asp-controller="User" asp-action="SubmitFeedback" method="post">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="customerId" value="@Model.CustomerId" />
+
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold text-secondary">Subject</label>
+                            <input type="text" name="subject" class="form-control" placeholder="e.g. Line speed enquiry, billing question" required />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold text-secondary">Message</label>
+                            <textarea name="message" class="form-control" rows="3" placeholder="Describe your question or feedback..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-outline-primary w-100 fw-bold">
+                            Send Feedback / Ticket <i class="bi bi-send ms-1"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Feedback History -->
+            @if (Model.CustomerFeedbacks.Any())
+            {
+                <div class="card border-0 shadow-sm rounded-4">
+                    <div class="card-header bg-white border-0 py-3">
+                        <h6 class="fw-bold text-dark mb-0"><i class="bi bi-journal-text text-primary me-2"></i>Recent Tickets</h6>
+                    </div>
+                    <div class="card-body p-3">
+                        <div class="list-group list-group-flush">
+                            @foreach (var fb in Model.CustomerFeedbacks.OrderByDescending(f => f.SubmittedDate).Take(3))
+                            {
+                                <div class="list-group-item px-0 py-2 border-bottom">
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <strong class="small text-dark">@fb.Subject</strong>
+                                        <span class="text-muted" style="font-size: 0.75rem;">@(fb.SubmittedDate?.ToString("MMM dd") ?? "")</span>
+                                    </div>
+                                    <p class="small text-muted mb-0 text-truncate">@fb.Message</p>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>

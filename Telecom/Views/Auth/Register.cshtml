@@ -1,0 +1,87 @@
+@{
+    ViewData["Title"] = "Customer Registration";
+    Layout = "_AuthLayout";
+}
+
+<div class="auth-card" style="max-width: 600px; margin: auto;">
+    <div class="text-center mb-4">
+        <div class="d-inline-flex align-items-center justify-content-center bg-primary text-white rounded-circle mb-3 shadow-sm" style="width: 64px; height: 64px;">
+            <i class="bi bi-person-plus fs-2"></i>
+        </div>
+        <h3 class="fw-bold text-dark mb-1">Join Nexus Telecom</h3>
+        <p class="text-muted small">Create your customer account to subscribe and track lines</p>
+    </div>
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-danger d-flex align-items-center py-2 mb-3 rounded-3" role="alert">
+            <i class="bi bi-exclamation-triangle-fill me-2"></i>
+            <div class="small">@ViewBag.Error</div>
+        </div>
+    }
+
+    <form asp-controller="Auth" asp-action="Register" method="post">
+        @Html.AntiForgeryToken()
+
+        <h6 class="fw-bold text-primary mb-3"><i class="bi bi-key me-1"></i> Account Credentials</h6>
+        <div class="row g-3 mb-3">
+            <div class="col-md-6">
+                <label class="form-label text-secondary small fw-bold">Username <span class="text-danger">*</span></label>
+                <input type="text" name="username" class="form-control" placeholder="Unique username" required />
+            </div>
+            <div class="col-md-6">
+                <label class="form-label text-secondary small fw-bold">Password <span class="text-danger">*</span></label>
+                <input type="password" name="password" class="form-control" placeholder="Password" required />
+            </div>
+        </div>
+
+        <h6 class="fw-bold text-primary mb-3"><i class="bi bi-person-vcard me-1"></i> Personal & Contact Info</h6>
+        <div class="row g-3 mb-3">
+            <div class="col-md-6">
+                <label class="form-label text-secondary small fw-bold">First Name <span class="text-danger">*</span></label>
+                <input type="text" name="firstName" class="form-control" placeholder="First Name" required />
+            </div>
+            <div class="col-md-6">
+                <label class="form-label text-secondary small fw-bold">Last Name <span class="text-danger">*</span></label>
+                <input type="text" name="lastName" class="form-control" placeholder="Last Name" required />
+            </div>
+        </div>
+
+        <div class="row g-3 mb-3">
+            <div class="col-md-6">
+                <label class="form-label text-secondary small fw-bold">CNIC / Passport <span class="text-danger">*</span></label>
+                <input type="text" name="cnicOrPassport" class="form-control" placeholder="12345-6789012-3" required />
+            </div>
+            <div class="col-md-6">
+                <label class="form-label text-secondary small fw-bold">City Code <span class="text-danger">*</span></label>
+                <input type="text" name="cityCode" class="form-control" maxlength="3" placeholder="001" required />
+            </div>
+        </div>
+
+        <div class="row g-3 mb-3">
+            <div class="col-md-6">
+                <label class="form-label text-secondary small fw-bold">Email Address <span class="text-danger">*</span></label>
+                <input type="email" name="email" class="form-control" placeholder="name@example.com" required />
+            </div>
+            <div class="col-md-6">
+                <label class="form-label text-secondary small fw-bold">Phone Number <span class="text-danger">*</span></label>
+                <input type="tel" name="phone" class="form-control" placeholder="555-0199" required />
+            </div>
+        </div>
+
+        <div class="mb-4">
+            <label class="form-label text-secondary small fw-bold">Premises Address <span class="text-danger">*</span></label>
+            <textarea name="address" class="form-control" rows="2" placeholder="Street address, City" required></textarea>
+        </div>
+
+        <div class="d-grid">
+            <button type="submit" class="btn btn-primary btn-lg rounded-3 fw-bold shadow-sm">
+                Complete Registration <i class="bi bi-check2-circle ms-1"></i>
+            </button>
+        </div>
+    </form>
+
+    <div class="border-top mt-4 pt-3 text-center">
+        <p class="text-muted small mb-0">Already registered? <a asp-controller="Auth" asp-action="Login" class="text-primary fw-bold text-decoration-none">Sign In here</a></p>
+    </div>
+</div>

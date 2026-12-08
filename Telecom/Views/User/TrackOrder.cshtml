@@ -1,0 +1,309 @@
+@model Telecom.Models.TrackOrderViewModel
+@{
+    ViewData["Title"] = "Track Order & Line Status";
+    Layout = "_UserLayout";
+}
+
+<div class="container-xl py-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <!-- Search Header -->
+            <div class="text-center mb-5">
+                <span class="badge bg-primary px-3 py-2 rounded-pill fw-bold mb-2">SELF-SERVICE STATUS LOOKUP</span>
+                <h2 class="fw-bold text-dark">Track Service Order or Active Line</h2>
+                <p class="text-muted small">
+                    Search by unique 11-digit Order ID (e.g., <code>B0000000001</code>), 16-digit Account ID (e.g., <code>B001000000000001</code>), Subscriber Name, or Contact Phone.
+                </p>
+
+                <!-- Search Form Box -->
+                <div class="card border-0 shadow-sm rounded-4 p-4 mt-4 bg-white text-start">
+                    <form asp-controller="User" asp-action="TrackOrder" method="get">
+                        <div class="row g-3 align-items-center">
+                            <div class="col-md-5">
+                                <label class="form-label small fw-bold text-secondary">Search Query</label>
+                                <div class="input-group">
+                                    <span class="input-group-text bg-light border-end-0 text-primary"><i class="bi bi-search"></i></span>
+                                    <input type="text" name="query" class="form-control border-start-0" placeholder="ID, Name, or Phone..." value="@Model.Query" autofocus />
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <label class="form-label small fw-bold text-secondary">Search By</label>
+                                <select name="searchType" class="form-select">
+                                    <option value="all" selected="@(Model.SearchType == "all")">All Fields</option>
+                                    <option value="id" selected="@(Model.SearchType == "id")">Unique ID (Order / Account)</option>
+                                    <option value="name" selected="@(Model.SearchType == "name")">Subscriber Name</option>
+                                    <option value="phone" selected="@(Model.SearchType == "phone")">Contact Phone</option>
+                                </select>
+                            </div>
+                            <div class="col-md-2">
+                                <label class="form-label small fw-bold text-secondary">Connection</label>
+                                <select name="connectionType" class="form-select">
+                                    <option value="">Any Type</option>
+                                    <option value="B" selected="@(Model.ConnectionType == "B")">Broadband (B)</option>
+                                    <option value="D" selected="@(Model.ConnectionType == "D")">Dial-Up (D)</option>
+                                    <option value="T" selected="@(Model.ConnectionType == "T")">Telephone (T)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-2 d-grid mt-md-4">
+                                <button class="btn btn-primary fw-bold rounded-3" type="submit">
+                                    <i class="bi bi-search me-1"></i> Search
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            @if (TempData["SuccessMessage"] != null)
+            {
+                <div class="alert alert-success d-flex align-items-center mb-4 rounded-3 shadow-sm" role="alert">
+                    <i class="bi bi-check-circle-fill me-2 fs-5"></i>
+                    <div>@TempData["SuccessMessage"]</div>
+                </div>
+            }
+
+            @if (!string.IsNullOrEmpty(Model.Message))
+            {
+                <div class="alert alert-warning d-flex align-items-center mb-4 rounded-3 shadow-sm" role="alert">
+                    <i class="bi bi-exclamation-triangle-fill me-2 fs-5"></i>
+                    <div>@Model.Message</div>
+                </div>
+            }
+
+            <!-- SINGLE ORDER RESULT -->
+            @if (Model.Order != null)
+            {
+                var ord = Model.Order;
+                <div class="card border-0 shadow-sm rounded-4 p-4 mb-4 bg-white">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center border-bottom pb-3 mb-4">
+                        <div>
+                            <span class="text-muted small">Order Tracking Reference:</span>
+                            <h3 class="fw-bold text-primary font-monospace mb-0">@ord.CustomOrderId</h3>
+                        </div>
+                        <div class="text-end">
+                            <span class="text-muted small d-block">Order Status:</span>
+                            <span class="badge bg-primary fs-6 px-3 py-2">@ord.OrderStatus</span>
+                        </div>
+                    </div>
+
+                    <!-- Progress Stepper -->
+                    <div class="row text-center mb-4 g-2">
+                        <div class="col-3">
+                            <div class="p-2 rounded bg-success text-white mb-2 shadow-sm">
+                                <i class="bi bi-check2-circle fs-4"></i>
+                            </div>
+                            <small class="fw-bold d-block">1. Order Placed</small>
+                            <span class="text-muted" style="font-size: 0.75rem;">Received</span>
+                        </div>
+                        <div class="col-3">
+                            @{
+                                string feasBg = ord.FeasibilityStatus == "Feasible" ? "bg-success text-white" : (ord.FeasibilityStatus == "Not Feasible" ? "bg-danger text-white" : "bg-warning text-dark");
+                            }
+                            <div class="p-2 rounded @feasBg mb-2 shadow-sm">
+                                <i class="bi bi-geo-alt fs-4"></i>
+                            </div>
+                            <small class="fw-bold d-block">2. Feasibility</small>
+                            <span class="text-muted" style="font-size: 0.75rem;">@ord.FeasibilityStatus</span>
+                        </div>
+                        <div class="col-3">
+                            @{
+                                string provBg = ord.Connection != null ? "bg-success text-white" : (ord.FeasibilityStatus == "Feasible" ? "bg-primary text-white" : "bg-light text-muted");
+                            }
+                            <div class="p-2 rounded @provBg mb-2 shadow-sm">
+                                <i class="bi bi-tools fs-4"></i>
+                            </div>
+                            <small class="fw-bold d-block">3. Technical Setup</small>
+                            <span class="text-muted" style="font-size: 0.75rem;">@(ord.Connection != null ? "Dispatched" : "In Progress")</span>
+                        </div>
+                        <div class="col-3">
+                            @{
+                                string actBg = ord.Connection != null ? "bg-success text-white" : "bg-light text-muted";
+                            }
+                            <div class="p-2 rounded @actBg mb-2 shadow-sm">
+                                <i class="bi bi-broadcast-pin fs-4"></i>
+                            </div>
+                            <small class="fw-bold d-block">4. Line Activated</small>
+                            <span class="text-muted" style="font-size: 0.75rem;">@(ord.Connection != null ? "Active" : "Pending")</span>
+                        </div>
+                    </div>
+
+                    <!-- Order Details Table -->
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="p-3 bg-light rounded-3">
+                                <div class="text-muted small">Service Package:</div>
+                                <div class="fw-bold fs-5">@ord.Plan?.PlanName</div>
+                                <div class="small text-muted">Type: @ord.Plan?.PlanType | Monthly Rental: $@ord.Plan?.RentalCharge</div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 bg-light rounded-3">
+                                <div class="text-muted small">Retail Store Center:</div>
+                                <div class="fw-bold fs-5">@(ord.Store != null ? ord.Store.StoreName : "N/A")</div>
+                                <div class="small text-muted">Contact: @(ord.Store != null ? ord.Store.ContactPhone : "N/A")</div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 bg-light rounded-3">
+                                <div class="text-muted small">Subscriber Name:</div>
+                                <div class="fw-bold">@ord.Customer?.FirstName @ord.Customer?.LastName</div>
+                                <div class="small text-muted">City Code: @ord.Customer?.CityCode | Phone: @ord.Customer?.Phone</div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 bg-light rounded-3">
+                                <div class="text-muted small">Order Submission Date:</div>
+                                <div class="fw-bold">@(ord.OrderDate?.ToString("MMMM dd, yyyy - hh:mm tt") ?? "N/A")</div>
+                                <div class="small text-muted">Installation: @ord.Customer?.Address</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    @if (ord.Connection != null)
+                    {
+                        <div class="alert alert-success mt-4 mb-0 rounded-3">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <div>
+                                    <h6 class="fw-bold mb-1"><i class="bi bi-check-circle-fill me-1"></i> Active Line Provisioned!</h6>
+                                    <span class="small">Your permanent 16-digit Account ID is: <strong class="font-monospace">@ord.Connection.AccountId</strong></span>
+                                </div>
+                                <a asp-controller="User" asp-action="TrackOrder" asp-route-query="@ord.Connection.AccountId" class="btn btn-sm btn-success rounded-pill px-3">
+                                    View Connection Details
+                                </a>
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+
+            <!-- SINGLE CONNECTION RESULT -->
+            @if (Model.Connection != null)
+            {
+                var conn = Model.Connection;
+                <div class="card border-0 shadow-sm rounded-4 p-4 mb-4 bg-white">
+                    <div class="d-flex flex-wrap justify-content-between align-items-center border-bottom pb-3 mb-4">
+                        <div>
+                            <span class="text-muted small">16-Digit Telecom Account ID:</span>
+                            <h3 class="fw-bold text-success font-monospace mb-0">@conn.AccountId</h3>
+                        </div>
+                        <div class="text-end">
+                            <span class="text-muted small d-block">Line Operational Status:</span>
+                            <span class="badge bg-success fs-6 px-3 py-2">@conn.Status</span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="p-3 bg-light rounded-3">
+                                <div class="text-muted small">Subscribed Plan:</div>
+                                <div class="fw-bold fs-5">@conn.Plan?.PlanName</div>
+                                <div class="small text-muted">Rental: $@conn.Plan?.RentalCharge / mo | Deposit: $@conn.Plan?.SecurityDeposit</div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 bg-light rounded-3">
+                                <div class="text-muted small">Assigned Hardware / Equipment:</div>
+                                <div class="fw-bold fs-5">@(conn.Product != null ? conn.Product.ProductName : "Standard Customer Premise Wiring")</div>
+                                <div class="small text-muted">Device Category: @(conn.Product != null ? conn.Product.ProductType : "N/A")</div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 bg-light rounded-3">
+                                <div class="text-muted small">Subscriber Details:</div>
+                                <div class="fw-bold">@conn.Customer?.FirstName @conn.Customer?.LastName</div>
+                                <div class="small text-muted">City Code: @conn.Customer?.CityCode | CNIC: @conn.Customer?.CnicOrPassport</div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 bg-light rounded-3">
+                                <div class="text-muted small">Activation Timestamp:</div>
+                                <div class="fw-bold">@(conn.ActivationDate?.ToString("MMMM dd, yyyy - hh:mm tt") ?? "N/A")</div>
+                                <div class="small text-muted">Address: @conn.Customer?.Address</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+
+            <!-- MULTIPLE SEARCH RESULTS (Orders List) -->
+            @if (Model.OrdersList != null && Model.OrdersList.Any() && Model.Order == null)
+            {
+                <div class="card border-0 shadow-sm rounded-4 p-4 mb-4 bg-white">
+                    <h5 class="fw-bold text-dark mb-3"><i class="bi bi-clock-history text-primary me-2"></i>Matching Service Orders (@Model.OrdersList.Count)</h5>
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Subscriber</th>
+                                    <th>Plan</th>
+                                    <th>Phone</th>
+                                    <th>Date</th>
+                                    <th>Feasibility</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var o in Model.OrdersList)
+                                {
+                                    <tr>
+                                        <td>
+                                            <a asp-action="TrackOrder" asp-route-query="@o.CustomOrderId" class="fw-bold font-monospace text-primary text-decoration-none">
+                                                @o.CustomOrderId
+                                            </a>
+                                        </td>
+                                        <td>@o.Customer?.FirstName @o.Customer?.LastName</td>
+                                        <td>@o.Plan?.PlanName</td>
+                                        <td>@o.Customer?.Phone</td>
+                                        <td class="small text-muted">@(o.OrderDate?.ToString("MMM dd, yyyy") ?? "-")</td>
+                                        <td><span class="badge @(o.FeasibilityStatus == "Feasible" ? "bg-success" : (o.FeasibilityStatus == "Not Feasible" ? "bg-danger" : "bg-warning text-dark"))">@o.FeasibilityStatus</span></td>
+                                        <td><span class="badge bg-secondary">@o.OrderStatus</span></td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            }
+
+            <!-- MULTIPLE SEARCH RESULTS (Connections List) -->
+            @if (Model.ConnectionsList != null && Model.ConnectionsList.Any() && Model.Connection == null)
+            {
+                <div class="card border-0 shadow-sm rounded-4 p-4 mb-4 bg-white">
+                    <h5 class="fw-bold text-dark mb-3"><i class="bi bi-router text-success me-2"></i>Matching Active Lines (@Model.ConnectionsList.Count)</h5>
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Account ID</th>
+                                    <th>Subscriber</th>
+                                    <th>Plan</th>
+                                    <th>Hardware</th>
+                                    <th>Activation</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var c in Model.ConnectionsList)
+                                {
+                                    <tr>
+                                        <td>
+                                            <a asp-action="TrackOrder" asp-route-query="@c.AccountId" class="fw-bold font-monospace text-success text-decoration-none">
+                                                @c.AccountId
+                                            </a>
+                                        </td>
+                                        <td>@c.Customer?.FirstName @c.Customer?.LastName</td>
+                                        <td>@c.Plan?.PlanName</td>
+                                        <td>@(c.Product != null ? c.Product.ProductName : "Standard Line")</td>
+                                        <td class="small text-muted">@(c.ActivationDate?.ToString("MMM dd, yyyy") ?? "-")</td>
+                                        <td><span class="badge bg-success">@c.Status</span></td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>

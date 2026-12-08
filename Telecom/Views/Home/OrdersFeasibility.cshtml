@@ -1,0 +1,362 @@
+@{
+    ViewData["Title"] = "Orders & Feasibility";
+    var pendingOrders = ViewBag.PendingOrders as IEnumerable<Telecom.Models.Order> ?? Enumerable.Empty<Telecom.Models.Order>();
+    var feasibleOrders = ViewBag.FeasibleOrders as IEnumerable<Telecom.Models.Order> ?? Enumerable.Empty<Telecom.Models.Order>();
+    var completedConnections = ViewBag.CompletedConnections as IEnumerable<Telecom.Models.Connection> ?? Enumerable.Empty<Telecom.Models.Connection>();
+    var technicians = ViewBag.Technicians as IEnumerable<Telecom.Models.Employee> ?? Enumerable.Empty<Telecom.Models.Employee>();
+    var products = ViewBag.Products as IEnumerable<Telecom.Models.Product> ?? Enumerable.Empty<Telecom.Models.Product>();
+    var stores = ViewBag.Stores as IEnumerable<Telecom.Models.RetailStore> ?? Enumerable.Empty<Telecom.Models.RetailStore>();
+    var plans = ViewBag.Plans as IEnumerable<Telecom.Models.Plan> ?? Enumerable.Empty<Telecom.Models.Plan>();
+}
+
+<div class="container-fluid px-4 pt-4">
+    <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+        <div>
+            <h3 class="fw-bold text-primary mb-1"><i class="bi bi-list-check me-2"></i>Technical Feasibility & Provisioning</h3>
+            <p class="text-muted m-0">Review line feasibility, assign technicians, allocate modems/routers, manage active/inactive lines, and place retail orders.</p>
+        </div>
+        <button class="btn btn-primary fw-bold" data-bs-toggle="modal" data-bs-target="#retailOrderModal">
+            <i class="bi bi-shop me-1"></i> Retail Desk: Place Customer Order
+        </button>
+    </div>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <i class="bi bi-check-circle-fill me-2"></i> @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <!-- Nav Tabs -->
+    <ul class="nav nav-pills mb-4" id="feasibilityTabs" role="tablist">
+        <li class="nav-item">
+            <button class="nav-link active fw-bold" id="pending-tab" data-bs-toggle="pill" data-bs-target="#pending" type="button">
+                <i class="bi bi-hourglass-split me-1"></i> Pending Feasibility (@pendingOrders.Count())
+            </button>
+        </li>
+        <li class="nav-item">
+            <button class="nav-link fw-bold" id="feasible-tab" data-bs-toggle="pill" data-bs-target="#feasible" type="button">
+                <i class="bi bi-tools me-1"></i> Ready to Provision (@feasibleOrders.Count())
+            </button>
+        </li>
+        <li class="nav-item">
+            <button class="nav-link fw-bold" id="completed-tab" data-bs-toggle="pill" data-bs-target="#completed" type="button">
+                <i class="bi bi-check2-all me-1"></i> Provisioned Connections (@completedConnections.Count())
+            </button>
+        </li>
+    </ul>
+
+    <div class="tab-content" id="feasibilityTabsContent">
+        <!-- TAB 1: PENDING FEASIBILITY -->
+        <div class="tab-pane fade show active" id="pending" role="tabpanel">
+            <div class="card border-0 shadow-sm rounded-3">
+                <div class="card-body p-0">
+                    @if (pendingOrders.Any())
+                    {
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Order ID (11-digit)</th>
+                                        <th>Customer</th>
+                                        <th>Address & City</th>
+                                        <th>Service Plan</th>
+                                        <th>Branch</th>
+                                        <th>Assign Technician</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var order in pendingOrders)
+                                    {
+                                        <tr>
+                                            <td><strong class="font-monospace text-primary">@order.CustomOrderId</strong></td>
+                                            <td>
+                                                <div class="fw-bold">@(order.Customer != null ? $"{order.Customer.FirstName} {order.Customer.LastName}" : "N/A")</div>
+                                                <small class="text-muted">@order.Customer?.Phone</small>
+                                            </td>
+                                            <td>
+                                                <div class="small">@order.Customer?.Address</div>
+                                                <span class="badge bg-light text-dark border">City: @order.Customer?.CityCode</span>
+                                            </td>
+                                            <td>
+                                                <div class="fw-bold">@order.Plan?.PlanName</div>
+                                                <small class="text-muted">Type: @order.Plan?.ConnectionType (Deposit: $@order.Plan?.SecurityDeposit)</small>
+                                            </td>
+                                            <td>@(order.Store != null ? order.Store.StoreName : "N/A")</td>
+                                            <td>
+                                                <form id="feasForm-@order.OrderId" asp-action="UpdateFeasibility" method="post" class="d-inline">
+                                                    @Html.AntiForgeryToken()
+                                                    <input type="hidden" name="orderId" value="@order.OrderId" />
+                                                    <select name="assignedTechId" class="form-select form-select-sm" style="min-width: 140px;">
+                                                        <option value="">-- Assign Tech --</option>
+                                                        @foreach (var tech in technicians)
+                                                        {
+                                                            <option value="@tech.EmployeeId" selected="@(order.AssignedTechId == tech.EmployeeId)">@tech.FirstName @tech.LastName</option>
+                                                        }
+                                                    </select>
+                                                </form>
+                                            </td>
+                                            <td>
+                                                <div class="btn-group btn-group-sm">
+                                                    <button type="button" class="btn btn-success" onclick="submitFeasibility(@order.OrderId, 'Feasible')">
+                                                        <i class="bi bi-check-lg"></i> Feasible
+                                                    </button>
+                                                    <button type="button" class="btn btn-outline-danger" onclick="submitFeasibility(@order.OrderId, 'Not Feasible')">
+                                                        <i class="bi bi-x-lg"></i> Reject
+                                                    </button>
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="p-4 text-center text-muted">
+                            <i class="bi bi-check-circle fs-2 d-block mb-2 text-success"></i>
+                            All submitted orders have had feasibility verified!
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 2: FEASIBLE ORDERS (READY TO PROVISION) -->
+        <div class="tab-pane fade" id="feasible" role="tabpanel">
+            <div class="card border-0 shadow-sm rounded-3">
+                <div class="card-body p-0">
+                    @if (feasibleOrders.Any())
+                    {
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Order ID</th>
+                                        <th>Subscriber</th>
+                                        <th>Requested Package</th>
+                                        <th>City Code</th>
+                                        <th>Assigned Tech</th>
+                                        <th>Allocate Hardware & Activate</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var order in feasibleOrders)
+                                    {
+                                        <tr>
+                                            <td><strong class="font-monospace text-success">@order.CustomOrderId</strong></td>
+                                            <td>
+                                                <div class="fw-bold">@order.Customer?.FirstName @order.Customer?.LastName</div>
+                                                <small class="text-muted">@order.Customer?.Phone</small>
+                                            </td>
+                                            <td>
+                                                <span class="badge bg-primary">@order.Plan?.PlanName</span>
+                                            </td>
+                                            <td><span class="badge bg-secondary font-monospace">@order.Customer?.CityCode</span></td>
+                                            <td>
+                                                @(order.AssignedTech != null ? $"{order.AssignedTech.FirstName} {order.AssignedTech.LastName}" : "Unassigned")
+                                            </td>
+                                            <td>
+                                                <form asp-action="CreateConnection" method="post" class="d-flex align-items-center gap-2">
+                                                    @Html.AntiForgeryToken()
+                                                    <input type="hidden" name="orderId" value="@order.OrderId" />
+                                                    <select name="productId" class="form-select form-select-sm" style="max-width: 220px;">
+                                                        <option value="">-- Assign Modem/Router --</option>
+                                                        @foreach (var prod in products)
+                                                        {
+                                                            <option value="@prod.ProductId">@prod.ProductName (@prod.QuantityInStock in stock)</option>
+                                                        }
+                                                    </select>
+                                                    <button type="submit" class="btn btn-sm btn-primary text-nowrap fw-bold">
+                                                        <i class="bi bi-broadcast-pin me-1"></i> Provision Connection
+                                                    </button>
+                                                </form>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="p-4 text-center text-muted">
+                            <i class="bi bi-inbox fs-2 d-block mb-2"></i>
+                            No feasible orders awaiting connection activation.
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 3: COMPLETED CONNECTIONS (WITH INACTIVATION MANAGEMENT) -->
+        <div class="tab-pane fade" id="completed" role="tabpanel">
+            <div class="card border-0 shadow-sm rounded-3">
+                <div class="card-body p-0">
+                    @if (completedConnections.Any())
+                    {
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th>Account ID (16-char)</th>
+                                        <th>Customer</th>
+                                        <th>Plan Name</th>
+                                        <th>Assigned Hardware</th>
+                                        <th>Activation Date</th>
+                                        <th>Operational Status</th>
+                                        <th class="text-end">Technical Control</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @foreach (var conn in completedConnections)
+                                    {
+                                        <tr>
+                                            <td><strong class="font-monospace text-primary">@conn.AccountId</strong></td>
+                                            <td>@conn.Customer?.FirstName @conn.Customer?.LastName</td>
+                                            <td>@conn.Plan?.PlanName</td>
+                                            <td>@(conn.Product != null ? conn.Product.ProductName : "Standard Premises Wiring")</td>
+                                            <td>@(conn.ActivationDate?.ToString("yyyy-MM-dd HH:mm") ?? "Active")</td>
+                                            <td>
+                                                <span class="badge @(conn.Status == "Active" ? "bg-success" : (conn.Status == "Temporarily Inactive" ? "bg-warning text-dark" : "bg-danger"))">
+                                                    @conn.Status
+                                                </span>
+                                            </td>
+                                            <td class="text-end">
+                                                <form asp-action="UpdateConnectionStatus" method="post" class="d-inline-flex gap-1 justify-content-end">
+                                                    @Html.AntiForgeryToken()
+                                                    <input type="hidden" name="connectionId" value="@conn.ConnectionId" />
+                                                    @if (conn.Status == "Active")
+                                                    {
+                                                        <button type="submit" name="status" value="Temporarily Inactive" class="btn btn-sm btn-outline-warning" title="Suspend line temporarily">
+                                                            <i class="bi bi-pause-circle"></i> Temp Inactive
+                                                        </button>
+                                                        <button type="submit" name="status" value="Permanently Inactive" class="btn btn-sm btn-outline-danger" title="Disconnect permanently">
+                                                            <i class="bi bi-slash-circle"></i> Perm Inactive
+                                                        </button>
+                                                    }
+                                                    else
+                                                    {
+                                                        <button type="submit" name="status" value="Active" class="btn btn-sm btn-success" title="Re-enable connection">
+                                                            <i class="bi bi-check-circle"></i> Reactivate Line
+                                                        </button>
+                                                    }
+                                                </form>
+                                            </td>
+                                        </tr>
+                                    }
+                                </tbody>
+                            </table>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="p-4 text-center text-muted">
+                            <i class="bi bi-router fs-2 d-block mb-2"></i>
+                            No provisioned connections yet.
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Retail Desk Order Entry -->
+<div class="modal fade" id="retailOrderModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <form asp-action="CreateRetailOrder" method="post">
+                @Html.AntiForgeryToken()
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold"><i class="bi bi-shop me-2 text-primary"></i>Retail Outlet Order Placement</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="text-muted small mb-3">Place a new subscription application for walk-in customers visiting a retail branch outlet.</p>
+
+                    <h6 class="fw-bold text-primary mb-2">1. Branch & Service Plan</h6>
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-secondary">Retail Branch <span class="text-danger">*</span></label>
+                            <select name="orderInput.StoreId" class="form-select" required>
+                                <option value="">-- Select Retail Branch --</option>
+                                @foreach (var s in stores)
+                                {
+                                    <option value="@s.StoreId">@s.StoreName (@s.CityCode - @s.City)</option>
+                                }
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-secondary">Communication Plan <span class="text-danger">*</span></label>
+                            <select name="orderInput.PlanId" class="form-select" required>
+                                <option value="">-- Select Package --</option>
+                                @foreach (var p in plans)
+                                {
+                                    <option value="@p.PlanId">@p.PlanName (@p.ConnectionType) - $@p.RentalCharge/mo</option>
+                                }
+                            </select>
+                        </div>
+                    </div>
+
+                    <h6 class="fw-bold text-primary mb-2">2. Walk-In Customer Information</h6>
+                    <div class="row g-3 mb-2">
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-secondary">First Name <span class="text-danger">*</span></label>
+                            <input name="customerInput.FirstName" class="form-control" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-secondary">Last Name <span class="text-danger">*</span></label>
+                            <input name="customerInput.LastName" class="form-control" required />
+                        </div>
+                    </div>
+                    <div class="row g-3 mb-2">
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-secondary">CNIC / Passport <span class="text-danger">*</span></label>
+                            <input name="customerInput.CnicOrPassport" class="form-control" placeholder="12345-6789012-3" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-secondary">3-Digit City Code <span class="text-danger">*</span></label>
+                            <input name="customerInput.CityCode" class="form-control" maxlength="3" placeholder="001" required />
+                        </div>
+                    </div>
+                    <div class="row g-3 mb-2">
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-secondary">Email Address <span class="text-danger">*</span></label>
+                            <input name="customerInput.Email" type="email" class="form-control" required />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label small fw-bold text-secondary">Phone Number <span class="text-danger">*</span></label>
+                            <input name="customerInput.Phone" type="tel" class="form-control" required />
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label small fw-bold text-secondary">Premises Address <span class="text-danger">*</span></label>
+                        <textarea name="customerInput.Address" class="form-control" rows="2" placeholder="Full premises address for line installation" required></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-primary fw-bold">Submit Retail Order</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<script>
+    function submitFeasibility(orderId, status) {
+        var form = document.getElementById('feasForm-' + orderId);
+        if (form) {
+            var hidden = document.createElement('input');
+            hidden.type = 'hidden';
+            hidden.name = 'status';
+            hidden.value = status;
+            form.appendChild(hidden);
+            form.submit();
+        }
+    }
+</script>

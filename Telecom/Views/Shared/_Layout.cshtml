@@ -1,0 +1,436 @@
+@using System.Security.Claims
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - Nexus Telecom System</title>
+
+    <meta name="description" content="Nexus Telecommunication Service & Management System" />
+
+    <link rel="icon" type="image/png" href="~/assets/images/favicon.ico" />
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="~/assets/libs/bootstrap/css/bootstrap.min.css" />
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="~/assets/libs/bootstrap-icons/bootstrap-icons.css" />
+
+    <!-- Charts -->
+    <link rel="stylesheet" href="~/assets/libs/apexcharts/apexcharts.css" />
+
+    <!-- Date Picker -->
+    <link rel="stylesheet" href="~/assets/libs/flatpickr/flatpickr.min.css" />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="~/assets/css/main.css" />
+
+    @RenderSection("Styles", required: false)
+</head>
+
+<body>
+    @{
+        var isAuthenticated = User.Identity?.IsAuthenticated ?? false;
+        var userRole = User.FindFirst(ClaimTypes.Role)?.Value ?? "Guest";
+        var displayName = User.FindFirst("DisplayName")?.Value ?? User.Identity?.Name ?? "Guest";
+        var isStaff = userRole == "Admin" || userRole == "Technical" || userRole == "Retail" || userRole == "Accounts";
+        var currentAction = ViewContext.RouteData.Values["action"]?.ToString();
+        var currentController = ViewContext.RouteData.Values["controller"]?.ToString();
+    }
+
+    <!-- Global Loading Progress Bar & Spinner -->
+    <div id="pageLoadingBar"></div>
+    <div id="pageLoadingSpinner"><div class="spinner-border spinner-border-sm" role="status"></div></div>
+
+    <!-- ============================= -->
+    <!-- SIDEBAR -->
+    <!-- ============================= -->
+
+    <div class="sidebar-wrapper" id="sidebar">
+
+        <!-- Logo -->
+        <a asp-controller="@(isStaff ? "Home" : "User")" asp-action="Index" class="sidebar-brand text-decoration-none">
+            <i class="bi bi-broadcast-pin text-primary fs-3"></i>
+            <span class="fw-bold tracking-wide">NEXUS</span>
+        </a>
+
+        <!-- SIDEBAR MENU -->
+        <div class="flex-grow-1 overflow-y-auto" id="sidebarMenuScroll">
+
+            <!-- BACK-OFFICE / STAFF -->
+            @if (isStaff || !isAuthenticated)
+            {
+                <div class="sidebar-menu-section">
+                    <div class="sidebar-menu-title">
+                        OPERATIONS & STAFF
+                    </div>
+                    <ul class="sidebar-menu-list">
+                        <li class="sidebar-menu-item">
+                            <a asp-controller="Home" asp-action="Index" class="sidebar-menu-link @(currentAction == "Index" && currentController == "Home" ? "active" : "")">
+                                <i class="bi bi-grid-fill"></i>
+                                <span>Staff Dashboard</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                @if (userRole == "Admin" || !isAuthenticated)
+                {
+                    <div class="sidebar-menu-section">
+                        <div class="sidebar-menu-title">
+                            ADMINISTRATION
+                        </div>
+                        <ul class="sidebar-menu-list">
+                            <li class="sidebar-menu-item">
+                                <a asp-controller="Home" asp-action="ManagePlans" class="sidebar-menu-link @(currentAction == "ManagePlans" ? "active" : "")">
+                                    <i class="bi bi-wifi"></i>
+                                    <span>Manage Plans</span>
+                                </a>
+                            </li>
+                            <li class="sidebar-menu-item">
+                                <a asp-controller="Home" asp-action="ManageStores" class="sidebar-menu-link @(currentAction == "ManageStores" ? "active" : "")">
+                                    <i class="bi bi-shop-window"></i>
+                                    <span>Retail Stores</span>
+                                </a>
+                            </li>
+                            <li class="sidebar-menu-item">
+                                <a asp-controller="Home" asp-action="ManageVendors" class="sidebar-menu-link @(currentAction == "ManageVendors" ? "active" : "")">
+                                    <i class="bi bi-building"></i>
+                                    <span>Vendors</span>
+                                </a>
+                            </li>
+                            <li class="sidebar-menu-item">
+                                <a asp-controller="Home" asp-action="ManageEmployees" class="sidebar-menu-link @(currentAction == "ManageEmployees" ? "active" : "")">
+                                    <i class="bi bi-people-fill"></i>
+                                    <span>Employees</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                }
+
+                @if (userRole == "Admin" || userRole == "Technical" || !isAuthenticated)
+                {
+                    <div class="sidebar-menu-section">
+                        <div class="sidebar-menu-title">
+                            TECHNICAL TEAM
+                        </div>
+                        <ul class="sidebar-menu-list">
+                            <li class="sidebar-menu-item">
+                                <a asp-controller="Home" asp-action="Inventory" class="sidebar-menu-link @(currentAction == "Inventory" ? "active" : "")">
+                                    <i class="bi bi-boxes"></i>
+                                    <span>Hardware Inventory</span>
+                                </a>
+                            </li>
+                            <li class="sidebar-menu-item">
+                                <a asp-controller="Home" asp-action="OrdersFeasibility" class="sidebar-menu-link @(currentAction == "OrdersFeasibility" ? "active" : "")">
+                                    <i class="bi bi-list-check"></i>
+                                    <span>Orders & Feasibility</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                }
+
+                @if (userRole == "Admin" || userRole == "Accounts" || !isAuthenticated)
+                {
+                    <div class="sidebar-menu-section">
+                        <div class="sidebar-menu-title">
+                            ACCOUNTS & FINANCE
+                        </div>
+                        <ul class="sidebar-menu-list">
+                            <li class="sidebar-menu-item">
+                                <a asp-controller="Home" asp-action="BillingList" class="sidebar-menu-link @(currentAction == "BillingList" ? "active" : "")">
+                                    <i class="bi bi-receipt"></i>
+                                    <span>Billing & Payments</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                }
+            }
+
+        </div>
+
+        <!-- SIDEBAR PROFILE -->
+        <div class="sidebar-profile">
+            <img src="~/assets/images/avatar.png" alt="Profile" class="sidebar-profile-img" />
+            <div class="sidebar-profile-info">
+                @if (isAuthenticated)
+                {
+                    <div class="sidebar-profile-name fw-bold text-truncate" style="max-width: 140px;">
+                        @displayName
+                    </div>
+                    <div class="sidebar-profile-email small text-muted">
+                        <span class="badge bg-primary text-white" style="font-size: 0.7rem;">@userRole</span>
+                    </div>
+                }
+                else
+                {
+                    <div class="sidebar-profile-name">
+                        <a asp-controller="Auth" asp-action="Login" class="btn btn-sm btn-outline-primary py-0 px-2">Sign In</a>
+                    </div>
+                    <div class="sidebar-profile-email small text-muted">
+                        Guest
+                    </div>
+                }
+            </div>
+        </div>
+
+    </div>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+
+        <!-- NAVBAR -->
+        <header class="navbar-custom">
+            <div class="navbar-left">
+                <!-- Desktop Sidebar Toggle -->
+                <button class="btn-desktop-toggle d-none d-xl-flex align-items-center justify-content-center me-3" id="desktop-sidebar-toggle">
+                    <i class="bi bi-chevron-bar-left"></i>
+                </button>
+
+                <!-- Mobile Sidebar Toggle -->
+                <button class="sidebar-toggle-btn me-2" id="sidebar-toggle">
+                    <i class="bi bi-list"></i>
+                </button>
+
+                <!-- Quick Actions Dropdown -->
+                <div class="dropdown ms-2">
+                    <button class="btn-quick-action dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <i class="bi bi-plus-lg"></i>
+                        <span>Shortcuts</span>
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-quick-action shadow-sm">
+                        <li class="dropdown-header">Storefront</li>
+                        <li>
+                            <a asp-controller="User" asp-action="PlaceOrder" class="dropdown-item">
+                                <i class="bi bi-cart-plus me-1"></i> Order Service
+                            </a>
+                        </li>
+                        <li>
+                            <a asp-controller="User" asp-action="TrackOrder" class="dropdown-item">
+                                <i class="bi bi-geo-alt me-1"></i> Track Line Status
+                            </a>
+                        </li>
+                        <li class="dropdown-divider"></li>
+                        <li class="dropdown-header">Operations</li>
+                        <li>
+                            <a asp-controller="Home" asp-action="OrdersFeasibility" class="dropdown-item">
+                                <i class="bi bi-list-check me-1"></i> Verify Feasibility
+                            </a>
+                        </li>
+                        <li>
+                            <a asp-controller="Home" asp-action="BillingList" class="dropdown-item">
+                                <i class="bi bi-receipt me-1"></i> Invoices & Billing
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Global Search Form -->
+            <form method="get" asp-controller="User" asp-action="TrackOrder" class="navbar-search-wrapper mb-0">
+                <input type="text"
+                       name="query"
+                       class="navbar-search-input"
+                       placeholder="Track Order ID or 16-digit Account ID..."
+                       id="main-search" />
+                <button type="submit" class="navbar-search-btn">
+                    <i class="bi bi-search"></i>
+                </button>
+            </form>
+
+            <!-- Navbar Right -->
+            <div class="navbar-actions">
+                <!-- Fullscreen -->
+                <button class="navbar-action-btn me-1" id="btn-fullscreen" title="Toggle Fullscreen">
+                    <i class="bi bi-arrows-fullscreen"></i>
+                </button>
+
+                <!-- User Profile Dropdown -->
+                <div class="dropdown ms-2">
+                    <button class="navbar-profile-btn dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        <img src="~/assets/images/avatar.png" class="navbar-profile-img" alt="Profile" />
+                        <span class="navbar-profile-name d-none d-md-inline ms-1">
+                            @displayName
+                        </span>
+                        <i class="bi bi-chevron-down ms-1"></i>
+                    </button>
+
+                    <ul class="dropdown-menu dropdown-menu-end dropdown-menu-profile shadow-sm">
+                        <li class="dropdown-header">
+                            <div>Signed in as: <strong>@displayName</strong></div>
+                            <small class="badge bg-light text-dark border">@userRole</small>
+                        </li>
+                        <li><hr class="dropdown-divider" /></li>
+                        @if (isAuthenticated)
+                        {
+                            @if (userRole == "Customer")
+                            {
+                                <li>
+                                    <a asp-controller="User" asp-action="Dashboard" class="dropdown-item">
+                                        <i class="bi bi-speedometer2 me-2"></i> Customer Portal
+                                    </a>
+                                </li>
+                            }
+                            else
+                            {
+                                <li>
+                                    <a asp-controller="Home" asp-action="Index" class="dropdown-item">
+                                        <i class="bi bi-grid me-2"></i> Staff Dashboard
+                                    </a>
+                                </li>
+                                <li>
+                                    <a asp-controller="User" asp-action="Index" class="dropdown-item">
+                                        <i class="bi bi-shop me-2"></i> View Storefront
+                                    </a>
+                                </li>
+                            }
+                            <li><hr class="dropdown-divider" /></li>
+                            <li>
+                                <a asp-controller="Auth" asp-action="Logout" class="dropdown-item text-danger fw-bold">
+                                    <i class="bi bi-box-arrow-right me-2"></i> Sign Out
+                                </a>
+                            </li>
+                        }
+                        else
+                        {
+                            <li>
+                                <a asp-controller="Auth" asp-action="Login" class="dropdown-item text-primary fw-bold">
+                                    <i class="bi bi-box-arrow-in-right me-2"></i> Sign In
+                                </a>
+                            </li>
+                            <li>
+                                <a asp-controller="Auth" asp-action="Register" class="dropdown-item">
+                                    <i class="bi bi-person-plus me-2"></i> Register Account
+                                </a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <!-- PAGE CONTENT -->
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer-custom">
+            <div class="footer-left">
+                <span class="footer-logo">
+                    <i class="bi bi-broadcast-pin text-primary me-1"></i> NEXUS SERVICE SYSTEM
+                </span>
+                <span class="footer-separator">|</span>
+                <span class="footer-copy">
+                    &copy; 2026 Nexus Communication System &bull; Database: NexusDB (SHAYAN\SQLEXPRESS)
+                </span>
+            </div>
+
+            <div class="footer-right">
+                <ul class="footer-links">
+                    <li><a asp-controller="User" asp-action="Index" class="footer-link">Plans</a></li>
+                    <li><a asp-controller="User" asp-action="TrackOrder" class="footer-link">Track</a></li>
+                    <li><a asp-controller="Home" asp-action="Index" class="footer-link">Staff Portal</a></li>
+                </ul>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="~/assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="~/assets/libs/apexcharts/apexcharts.min.js"></script>
+    <script src="~/assets/libs/flatpickr/flatpickr.min.js"></script>
+    <script src="~/assets/js/dashboard.js"></script>
+
+    <!-- Sidebar Scroll Retention & Page Loading Animation -->
+    <script>
+        // 1. Sidebar Scroll Position Persistence
+        (function () {
+            var scrollContainer = document.getElementById('sidebarMenuScroll');
+            if (scrollContainer) {
+                var savedScroll = sessionStorage.getItem('nexus_admin_sidebar_scroll');
+                if (savedScroll !== null) {
+                    scrollContainer.scrollTop = parseInt(savedScroll, 10);
+                }
+
+                // If active link is outside view, scroll it in
+                var activeLink = scrollContainer.querySelector('.sidebar-menu-link.active');
+                if (activeLink && savedScroll === null) {
+                    activeLink.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+                }
+
+                var sidebarLinks = scrollContainer.querySelectorAll('a.sidebar-menu-link');
+                sidebarLinks.forEach(function (link) {
+                    link.addEventListener('click', function () {
+                        sessionStorage.setItem('nexus_admin_sidebar_scroll', scrollContainer.scrollTop);
+                    });
+                });
+
+                window.addEventListener('beforeunload', function () {
+                    if (scrollContainer) {
+                        sessionStorage.setItem('nexus_admin_sidebar_scroll', scrollContainer.scrollTop);
+                    }
+                });
+            }
+        })();
+
+        // 2. Smooth Page Loading Transition
+        (function () {
+            var bar = document.getElementById('pageLoadingBar');
+            var spinner = document.getElementById('pageLoadingSpinner');
+
+            function startLoading() {
+                if (!bar) return;
+                bar.classList.add('active');
+                if (spinner) spinner.classList.add('active');
+                bar.style.width = '30%';
+                setTimeout(function () { if (bar) bar.style.width = '65%'; }, 150);
+                setTimeout(function () { if (bar) bar.style.width = '88%'; }, 450);
+            }
+
+            function finishLoading() {
+                if (!bar) return;
+                bar.style.width = '100%';
+                setTimeout(function () {
+                    bar.classList.remove('active');
+                    if (spinner) spinner.classList.remove('active');
+                    setTimeout(function () {
+                        bar.style.width = '0%';
+                    }, 250);
+                }, 180);
+            }
+
+            window.addEventListener('load', finishLoading);
+            window.addEventListener('pageshow', finishLoading);
+
+            document.addEventListener('click', function (e) {
+                var anchor = e.target.closest('a');
+                if (!anchor) return;
+                var href = anchor.getAttribute('href');
+                var target = anchor.getAttribute('target');
+
+                if (!href || href.startsWith('#') || href.startsWith('javascript:') || target === '_blank') return;
+                if (anchor.hasAttribute('download') || anchor.hasAttribute('data-bs-toggle') || anchor.hasAttribute('data-bs-target')) return;
+
+                startLoading();
+            });
+
+            document.addEventListener('submit', function (e) {
+                var form = e.target;
+                if (form.getAttribute('target') === '_blank') return;
+                startLoading();
+            });
+        })();
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+
+</html>

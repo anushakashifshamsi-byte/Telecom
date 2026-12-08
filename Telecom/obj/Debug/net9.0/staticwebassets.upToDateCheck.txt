@@ -1,0 +1,159 @@
+wwwroot\assets\css\main.css
+wwwroot\assets\images\avatar.png
+wwwroot\assets\images\favicon.ico
+wwwroot\assets\images\spark-admin-free.png
+wwwroot\assets\images\user_1.jpg
+wwwroot\assets\images\user_2.jpg
+wwwroot\assets\images\user_3.jpg
+wwwroot\assets\images\user_4.jpg
+wwwroot\assets\images\user_5.jpg
+wwwroot\assets\images\user_6.jpg
+wwwroot\assets\images\user_7.jpg
+wwwroot\assets\images\user_8.jpg
+wwwroot\assets\js\auth.js
+wwwroot\assets\js\dashboard.js
+wwwroot\assets\libs\apexcharts\apexcharts.css
+wwwroot\assets\libs\apexcharts\apexcharts.min.js
+wwwroot\assets\libs\bootstrap-icons\bootstrap-icons.css
+wwwroot\assets\libs\bootstrap-icons\fonts\bootstrap-icons.woff
+wwwroot\assets\libs\bootstrap-icons\fonts\bootstrap-icons.woff2
+wwwroot\assets\libs\bootstrap\css\bootstrap.min.css
+wwwroot\assets\libs\bootstrap\js\bootstrap.bundle.min.js
+wwwroot\assets\libs\flatpickr\flatpickr.min.css
+wwwroot\assets\libs\flatpickr\flatpickr.min.js
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\jquery\LICENSE.txt
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\jquery\dist\jquery.slim.min.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\jquery\dist\jquery.slim.min.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\jquery\dist\jquery.slim.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\jquery\dist\jquery.min.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\jquery\dist\jquery.min.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\jquery\dist\jquery.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\jquery-validation\LICENSE.md
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\jquery-validation\dist\additional-methods.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\js\site.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\favicon.ico
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\css\site.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\assets\libs\flatpickr\flatpickr.min.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\assets\libs\flatpickr\flatpickr.min.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\assets\libs\bootstrap\js\bootstrap.bundle.min.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\assets\libs\bootstrap\css\bootstrap.min.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\assets\libs\bootstrap-icons\bootstrap-icons.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\assets\libs\apexcharts\apexcharts.min.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\assets\libs\apexcharts\apexcharts.css
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\assets\js\dashboard.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\assets\js\auth.js
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\assets\images\favicon.ico
+C:\Users\Classic Laptop\OneDrive\Documents\Telecom\Telecom\wwwroot\assets\css\main.css
